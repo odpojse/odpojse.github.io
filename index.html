@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-icon.png">
+<title>Odpoj se – Digitální detox na hradě Hauenštejn</title>
+<meta name="claude:search" content="Web značky Odpoj se – Digitální detox: svatby, pobyty, firemní akce a hry na středověkém hradě v Krušných horách, kde není signál. Čtyřjazyčný web (čeština, němčina, angličtina, polština) se světlým zeleno-zlatým vzhledem, fotkou hradu z dronu, proklikem na detail každé akce s cenou, galerií komnat a proběhlých akcí a poptávkovým formulářem. Podobá se webu eventové agentury nebo hotelu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--bg2:#f3f6f0;--cream:#f3f6f0;--ink:#1f2a22;--mute:#2f3a32;--green:#2e7d4f;--green2:#1d5c38;--gold:#e0a82e;--gold3:#a8731a;--line:#d6e4d3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5.6vw,58px);color:var(--green2)}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:clamp(72px,10vw,130px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:40px;background:var(--gold);color:var(--ink);font-weight:800;text-decoration:none;border:0;font-size:18px;cursor:pointer;font-family:inherit}
+.btn.o{background:none;color:var(--green);border:2px solid var(--green)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.lead{font-size:clamp(19px,2.1vw,23px);color:var(--mute);max-width:62ch;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;text-decoration:none;flex:none}.logo img{height:48px;width:auto;display:block}.flogo{display:block;width:min(320px,80%);height:auto;margin:0 auto 18px}
+.menu{display:flex;gap:16px;margin-left:auto}
+.menu a{text-decoration:none;color:var(--ink);font-weight:700;font-size:17px;white-space:nowrap}
+.menu a:hover{color:var(--green)}
+.lang{display:flex;gap:4px}
+.lang button{background:none;border:1px solid transparent;color:var(--ink);font:700 16px 'Source Sans 3',sans-serif;min-width:40px;min-height:40px;border-radius:8px;cursor:pointer}
+.lang button[aria-pressed=true]{border-color:var(--green);color:var(--green);background:var(--bg2)}
+.burger{display:none;width:44px;height:44px;border:0;background:var(--bg2);border-radius:10px;font-size:24px;color:var(--green2);cursor:pointer}
+@media(max-width:1220px){.burger{display:block}.lang{margin-left:auto}.menu{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.12)}.menu.open{display:flex}.menu a{padding:14px 22px;border-top:1px solid var(--line);font-size:18px}}
+@media(max-width:420px){.logo img{height:40px}.lang button{min-width:34px}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Odpoj se"><img src="img/logo-nav.png" alt="Odpoj se" width="140" height="48"></a>
+    <div class="menu">
+      <a href="#aktualne" data-k="nm1">Akce</a>
+      <a href="#sluzby" data-k="nm2">Služby</a>
+      <a href="#komnaty" data-k="nm3">Hrad</a>
+      <a href="#videa" data-k="nm4">Galerie</a>
+      <a href="#ja" data-k="nm5">O nás</a>
+      <a href="#kontakt" data-k="n5">Kontakt</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="lang" role="group" aria-label="Jazyk / Sprache / Language / Język">
+      <button data-l="cs">CZ</button><button data-l="de">DE</button><button data-l="en">EN</button><button data-l="pl">PL</button>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 70px;background:#1d3a28}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,18,0) 0%,rgba(10,30,18,.15) 40%,rgba(10,30,18,.78) 100%)}
+.hero .wrap{position:relative;z-index:1}
+.hero .k{color:#ffd877;font-weight:800;font-size:20px;margin-bottom:12px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.hero h1{font-size:clamp(48px,9vw,112px);color:#fff;text-shadow:0 3px 6px rgba(0,0,0,.45),0 8px 40px rgba(0,0,0,.55);max-width:13ch}
+.hero .lead{color:#fff;margin:18px 0 28px;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.hero .b{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn.o{color:#fff;border-color:#fff}
+.nosig{position:absolute;right:20px;top:90px;z-index:1;background:rgba(255,255,255,.92);border-radius:14px;padding:12px 16px;font-weight:800;color:var(--green2);display:flex;gap:10px;align-items:center}
+.nosig svg{width:26px;height:26px}
+</style>
+<header class="hero" id="top">
+  <img src="img/hrad-dron.jpg" alt="Horní hrad Hauenštejn z dronu, uprostřed lesů" data-ka="alt1">
+  <div class="nosig"><svg viewBox="0 0 24 24" fill="none" stroke="#2e7d4f" stroke-width="2"><path d="M4 20v-3M9 20v-7M14 20v-11M19 20V5"/><path d="M3 3l18 18" stroke="#e0705a"/></svg><span data-k="sig">0 signálu</span></div>
+  <div class="wrap">
+    <div class="k" data-k="h0">Digitální detox v Krušných horách</div>
+    <h1 data-k="h1">Vypni mobil. Zapni zážitek.</h1>
+    <p class="lead" data-k="h2">Středověký hrad ze 13. století uprostřed lesů, kde mobil prakticky nechytá signál. Pořádám tu svatby, pobyty, firemní akce a hry, na které se vzpomíná roky.</p>
+    <div class="b"><a class="btn" href="#aktualne" data-k="h4">Aktuální akce</a><a class="btn o" href="#kontakt" data-k="h3">Poptat akci</a></div>
+  </div>
+</header>
+
+<style>
+#aktualne{background:#fff}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:56px}
+.offer:first-child{grid-column:1/-1}
+.offer:first-child img{min-height:0;height:100%;max-height:460px}
+.offer img.poster{object-fit:contain;background:#16201a}
+@media(max-width:560px){.offer:first-child img{height:auto}}
+#aktualne{padding-top:70px}
+.offer{border-radius:24px;background:var(--bg2);overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.offer img{width:100%;height:100%;min-height:240px;object-fit:cover}
+.offer .in{padding:30px 30px 32px;display:flex;flex-direction:column;gap:10px}
+.offer .t{align-self:flex-start;background:var(--gold);color:var(--ink);font-weight:800;font-size:15px;padding:4px 12px;border-radius:20px}
+.offer h3{font-size:25px;color:var(--green2)}
+.offer p{margin:0;color:var(--ink)}
+.offer .pr{margin-top:auto}
+.offer .hl{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:17px;color:var(--ink)}
+.offer .hl li{padding-left:24px;position:relative}
+.offer .hl li::before{content:'✓';position:absolute;left:0;color:var(--green);font-weight:800}
+.offer:first-child .hl{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+@media(max-width:700px){.offer:first-child .hl{grid-template-columns:1fr}}
+.offer .pr{color:var(--gold3);font-weight:800;font-size:20px}
+.offer .bb{display:flex;gap:10px;flex-wrap:wrap}
+.gift{margin-top:30px;background:var(--green2);color:#fff;border-radius:20px;padding:26px 30px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.gift h3{font-size:26px;color:#ffd877;margin-bottom:6px}
+.gift p{margin:0;color:#fff;max-width:60ch}
+@media(max-width:1000px){.offers{grid-template-columns:1fr}}
+@media(max-width:560px){.offer{grid-template-columns:1fr}.offer img{min-height:0;aspect-ratio:16/10}}
+</style>
+<section id="aktualne">
+  <div class="wrap">
+    <h2 data-k="o0">Aktuální akce</h2>
+    <p class="lead" data-k="o0t">Klikněte na „Co obsahuje“ a dozvíte se všechno: program, jídlo, ubytování i cenu.</p>
+    <div class="offers" id="offerList"></div>
+    <div class="plan2" id="plany">
+      <h3 class="sub" data-k="y0">Co chystáme na rok 2027</h3>
+      <p data-k="y0t">Nové hry, oblíbené tradice a hlavně spousta chvil bez mobilu. Termíny postupně doplňujeme.</p>
+      <div class="plist" id="planList"></div>
+      <div class="plan-end"><p data-k="y1">…a mnoho dalšího!</p><a class="btn o" href="#kontakt" data-k="y1c">Chci vědět o termínech jako první</a></div>
+    </div>
+    <div class="gift">
+      <div><h3 data-k="g1">Darujte zážitek místo věci</h3><p data-k="g1t">Na každou akci i na pobyt na hradě vystavím dárkový poukaz se jménem obdarovaného. Pošlu ho e-mailem do druhého dne, hotový k vytištění.</p></div>
+      <a class="btn" href="#kontakt" data-pick="poukaz" data-k="g1c">Objednat poukaz</a>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="pribeh">
+  <img src="img/hrad-podzim.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <h2 data-k="s0">Místo, kde se konečně odpojíš</h2>
+    <p class="txt" data-k="s0t">Cesta se stáčí hlubokým lesem, a když projedeš bránou, mobil ztratí poslední čárku signálu. Přesně tady to začíná. Žádné notifikace, porady ani nekonečné scrollování. Jen kamenné zdi, které pamatují 13. století, šumění lesa, praskání ohně a lidi, se kterými si zase opravdu povídáš. Zahoď mobil do šuplíku a dopřej si víkend, kdy patříš jen sobě, svým blízkým a přírodě.</p>
+    <div class="steps">
+      <div><b data-k="s1">Přijedeš</b><span data-k="s1t">Hrad uprostřed Krušných hor, hodinu a půl z Prahy a kousek od německých hranic.</span></div>
+      <div><b data-k="s2">Odpojíš se</b><span data-k="s2t">Signál končí u brány. Tvůj den řídí slunce, oheň a dobré jídlo, ne telefon.</span></div>
+      <div><b data-k="s3">Zažiješ</b><span data-k="s3t">Hostiny při svíčkách, hry, šerm, procházky arboretem a noci pod hvězdami.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="why">
+  <div class="wrap">
+    <div><h3 data-k="w1">Bez signálu</h3><p data-k="w1t">Žádné notifikace, žádné e-maily. Jen les, ticho, oheň a lidi kolem stolu.</p></div>
+    <div><h3 data-k="w2">Hrad s příběhem</h3><p data-k="w2t">Hrad opravují dobrovolníci. Výtěžek z akcí jde zpátky do jeho záchrany.</p></div>
+    <div><h3 data-k="w3">Mluvíme česky i německy</h3><p data-k="w3t">Jsme kousek za hranicí. Domluvíme se česky, německy i anglicky.</p></div>
+  </div>
+</div>
+
+<section id="sluzby">
+  <div class="wrap">
+    <h2 data-k="sv0">Co pro vás uděláme</h2>
+    <div class="tabs" role="tablist">
+      <button type="button" class="tab on" data-tab="akce" role="tab" data-k="sv1">Na hradě</button>
+      <button type="button" class="tab" data-tab="mimo" role="tab" data-k="sv2">I mimo hrad</button>
+    </div>
+    <div class="tp" id="akce">
+      <p class="lead" data-k="a0t">Řeknete mi, co si představujete, a já se postarám o zbytek: program, jídlo, ubytování i výzdobu.</p>
+      <div class="cards" id="whatList"></div>
+    </div>
+    <div class="tp" id="mimo" hidden>
+      <p class="lead" data-k="mx0t">S manželem zajistíme vaši svatbu, oslavu nebo firemní akci kdekoli, nejen na hradě. Ozvučíme, vyzdobíme, půjčíme vybavení, nebo k vám přivezeme celou hru či event.</p>
+    <div class="mimo">
+      <div class="ph"><img src="img/sv-oblouk.jpg" alt="" loading="lazy"><img src="img/sv-sweetbar.jpg" alt="" loading="lazy"></div>
+      <div>
+        <div class="svc" id="svcList"></div>
+        <div class="cta"><a class="btn" href="#kontakt" data-pick="mimo" data-k="mx1">Poptat služby</a><span data-k="mx2">Napište, kde a kdy akce bude. Domluvíme se.</span></div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="komnaty">
+  <div class="wrap">
+    <h2 data-k="k0">Komnaty a sály</h2>
+    <p class="lead" data-k="k0t">Spíte přímo na hradě, v komnatách pro skupiny. Hodujete v trofejním sále nebo ve sklepení pod gotickou klenbou při svíčkách.</p>
+    <div class="rooms">
+      <div class="gal" id="roomGal"></div>
+      <div>
+        <div class="facts">
+          <div><b>13.</b><span data-k="f1">století</span></div>
+          <div><b>70–90</b><span data-k="f2">lůžek (v zimě 70, v létě až 90)</span></div>
+          <div><b>2 000+</b><span data-k="f3">hostů zvládne venkovní akce</span></div>
+          <div><b>0</b><span data-k="f4">signálu</span></div>
+        </div>
+        <ul class="rl">
+          <li data-k="r1">Komnaty pro 5 až 15 lidí, každá skupina má svou komnatu jen pro sebe</li>
+          <li data-k="r2">Některé komnaty mají vlastní koupelnu, jiné vytápějí kamna</li>
+          <li data-k="r3">Trofejní sál, hodovní sál, klenbovna a sklepení pro hostiny</li>
+          <li data-k="r4">Nově zrekonstruovaná kuchyně a vlastní kuchař</li>
+          <li data-k="r5">Nádvoří, hradby, arboretum a kaple, v létě i stanování</li>
+        </ul>
+        <button class="btn o" type="button" data-open="komnaty" data-k="k1">Prohlédnout komnaty</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mapa">
+  <div class="wrap">
+    <h2 data-k="m0">Jak k nám</h2>
+    <div class="grid2">
+      <div class="map">
+        <svg viewBox="0 0 600 420" role="img" aria-label="Mapa: Horní hrad Hauenštejn mezi Karlovými Vary a Klášterecem nad Ohří">
+          <rect width="600" height="420" fill="#eaf2e4"/>
+          <path d="M0 40 C120 60 180 20 260 50 C330 75 400 30 470 60 C520 80 560 70 600 90" fill="none" stroke="#9b8a6a" stroke-width="2.5" stroke-dasharray="10 7"/>
+          <text x="20" y="28" font-size="15" fill="#6d5c3b" font-family="Source Sans 3,sans-serif" font-weight="700" data-k="mDE">NĚMECKO</text>
+          <text x="20" y="72" font-size="14" fill="#6d5c3b" font-family="Source Sans 3,sans-serif" data-k="mCZ">ČESKO</text>
+          <path d="M40 330 C120 300 170 290 230 250 C290 210 350 215 420 190 C480 170 530 160 600 150" fill="none" stroke="#7fb3d5" stroke-width="7" stroke-linecap="round"/>
+          <text x="470" y="148" font-size="14" fill="#3f7aa0" font-family="Source Sans 3,sans-serif" font-style="italic" data-k="mRiver">řeka Ohře</text>
+          <path d="M30 120 Q170 80 300 150 T600 120" fill="none" stroke="#a8c79a" stroke-width="60" opacity=".55" stroke-linecap="round"/>
+          <text x="330" y="112" font-size="15" fill="#3d6b3a" font-family="Source Sans 3,sans-serif" font-weight="700" data-k="mHory">Krušné hory</text>
+          <path d="M90 380 L170 280 L330 180 L460 220 L560 260" fill="none" stroke="#c9a24a" stroke-width="4" stroke-linecap="round"/>
+          <g font-family="Source Sans 3,sans-serif" font-size="15" fill="#1f2a22">
+            <circle cx="90" cy="380" r="7" fill="#1f2a22"/><text x="102" y="385" font-weight="700">Karlovy Vary</text>
+            <circle cx="170" cy="280" r="6" fill="#1f2a22"/><text x="182" y="294">Ostrov</text>
+            <circle cx="460" cy="220" r="6" fill="#1f2a22"/><text x="420" y="246">Klášterec n. O.</text>
+            <circle cx="560" cy="260" r="6" fill="#1f2a22"/><text x="510" y="285">Chomutov</text>
+            <circle cx="150" cy="70" r="6" fill="#1f2a22"/><text x="162" y="64">Oberwiesenthal</text>
+            <text x="440" y="400" fill="#6d5c3b" data-k="mPraha">→ Praha 1,5 h</text>
+          </g>
+          <g transform="translate(300 175)">
+            <circle r="30" fill="#2e7d4f" opacity=".18"/>
+            <path d="M-14 12 V-8 h6 v-6 h5 v6 h6 v-6 h5 v6 h6 V12 Z" fill="#1d5c38"/>
+            <rect x="-4" y="2" width="8" height="10" fill="#ffd877"/>
+            <text x="0" y="48" text-anchor="middle" font-family="Cinzel,serif" font-weight="900" font-size="17" fill="#1d5c38">Horní hrad</text>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <p class="addr">Horní hrad Hauenštejn</p>
+        <p style="margin:0" data-k="m1">Horní Hrad 1, 363 01 Krásný Les, Krušné hory</p>
+        <ul class="how">
+          <li data-k="m2">Autem asi 1,5 hodiny z Prahy, 25 minut z Karlových Varů</li>
+          <li data-k="m3">Parkování přímo pod hradem u památných dubů</li>
+          <li data-k="m4">Vlakem do Stráže nad Ohří, pak 4 km pěšky lesem</li>
+          <li data-k="m5">Kousek za hranicí: z Oberwiesenthalu asi 40 minut</li>
+        </ul>
+        <div class="mb">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=50.34618,13.01784" data-k="m6">Navigovat (Google Mapy)</a>
+          <a class="btn o" href="https://mapy.cz/zakladni?q=Horn%C3%AD%20Hrad%201%2C%20Kr%C3%A1sn%C3%BD%20Les" data-k="m7">Otevřít na Mapy.cz</a>
+        </div>
+        <p style="color:var(--mute);font-size:17px;margin-top:10px">GPS: 50.3462 N, 13.0178 E</p>
+      </div>
+    </div>
+    <div class="owner">
+      <div class="o1">
+        <h3 data-k="w0">Majitel hradu Pavel Palacký a jeho rodina</h3>
+        <p data-k="w0a">Hrad patří Pavlu Palackému, potomkovi historika Františka Palackého. V roce 2000 koupil chátrající ruinu a od té doby ji s rodinou a stovkami dobrovolníků kámen po kameni zachraňuje.</p>
+        <p data-k="w0b">S Pavlem i celou jeho rodinou máme moc dobré vztahy a pro hrad pracuji opravdu ráda. Děkuju jim za důvěru a za to, že tu můžu tvořit.</p>
+      </div>
+      <div class="o2">
+        <h3 data-k="w9">Děkuji všem</h3>
+        <p data-k="w9a">Velké díky patří každému, kdo se mnou celou tu dobu spolupracuje: dobrovolníkům, kuchařům, herci, šermířům, fotografům, partnerům, sponzorům i všem hostům, kteří k nám jezdí a šíří dobré jméno hradu dál. Bez vás by to nešlo.</p>
+      </div>
+    </div>
+    <p class="note" data-k="w8">Tyto stránky jsou moje stránky Odpoj se a nenahrazují oficiální stránky Horního hradu. Všechny informace o hradu, otevírací době a prohlídkách najdete na www.hornihrad.cz.</p>
+  </div>
+</section>
+
+<section id="videa">
+  <div class="wrap">
+    <h2 data-k="x0">Podívejte se na hrad</h2>
+    <p class="lead" data-k="x0t">Krátká videa z hradu. Pusťte si zimu, Mikuláše i příběh svatby na hradě ze 13. století.</p>
+    <div class="vrow" id="vrow">
+      <figure><video src="video/zima.mp4" poster="video/zima.jpg" controls playsinline preload="none"></video><figcaption><b data-k="x1">Hrad v zimě</b><span data-k="x1t">Hauenštejn se probudil do bílého ticha.</span></figcaption></figure>
+      <figure><video src="video/svatby-pribeh.mp4" poster="video/svatby-pribeh.jpg" controls playsinline preload="none"></video><figcaption><b data-k="x2">Vezměte se na hradě ze 13. století</b><span data-k="x2t">Tenhle hrad čekal 700 let. Na váš příběh.</span></figcaption></figure>
+      <figure><video src="video/mikulas.mp4" poster="video/mikulas.jpg" controls playsinline preload="none"></video><figcaption><b data-k="x3">Mikuláš na hradě</b><span data-k="x3t">Poděkování partnerům, díky kterým byl Mikuláš kouzelný.</span></figcaption></figure>
+      <figure><video src="video/svatba-den.mp4" poster="video/svatba-den.jpg" controls playsinline preload="none"></video><figcaption><b data-k="x4">Svatba – příběh jednoho dne</b><span data-k="x4t">Daleko od světa, uprostřed lesů Krušných hor.</span></figcaption></figure>
+    </div>
+    <div class="vnav"><button type="button" id="vprev" aria-label="Předchozí">‹</button><button type="button" id="vnext" aria-label="Další">›</button></div>
+  </div>
+</section>
+
+<section id="probehlo">
+  <div class="wrap">
+    <h2 data-k="p0">Akce, které jsem na hradě pořádala</h2>
+    <p class="lead" data-k="p0t">Svatby, hry, trhy i festivaly. Hrad žije celý rok a každá akce pomáhá s jeho opravami.</p>
+    <div class="past" id="pastList"></div>
+  </div>
+</section>
+
+<section id="ja">
+  <div class="wrap me">
+    <img src="img/sarka-hradby.jpg" alt="Šárka Stolariková Hošmanová na hradbách" style="object-position:60% 50%">
+    <div>
+      <h2 data-k="j0">Kdo jsem a co mě váže k hradu</h2>
+      <p class="quote" data-k="j1">„Malé akce neumím. Umím jen ty, na které se vzpomíná.“</p>
+      <p class="lead" data-k="j2">Jsem Šárka Stolariková Hošmanová. Na Horní hrad Hauenštejn jezdím přes dvacet let. Nejdřív jako dobrovolnice, která tu pomáhala s opravami, dnes jako ta, která tu vymýšlí a vede akce.</p>
+      <p class="role" data-k="em1">Na Horním hradě Hauenštejn pracuji jako eventová manažerka. Domluvíte se se mnou i na rezervaci hradu pro vaši vlastní akci: oslavu, firemní večírek, teambuilding, sraz nebo cokoli jiného.</p>
+      <p data-k="j3">Na hrad jsem poprvé přijela před víc než dvaceti lety s pionýrem. Tehdy to byla ruina a my jsme ho opravovali kámen po kameni: tahali jsme kameny dole od rybníka, stavěli zídky a kopali. Spali jsme na matracích na betonu v místech, kde ještě nebyla ani střecha, koupali se ve vaně v hradní zahradě a na záchod chodili do lesa nebo na toitoiky. Dnes je z hradu krásné a moderní místo se splachovacími záchody a moderními pokoji. Za ty roky se stal mým druhým domovem. Žiju sice v Praze, ale každou volnou chvíli trávím tady a vymýšlím akce a eventy, protože miluju děti i davy lidí. Dělám to se svým úžasným manželem a s partou skvělých lidí.</p>
+      <p data-k="j4">Vystudovala jsem hotelovou školu v Mariánských Lázních a HR a v gastru pracuju skoro celý život. Mluvím česky, německy a anglicky. Jsem lvice: průbojná, upovídaná a trošku šílená, a miluju moment, kdy hostům spadne čelist.</p>
+      <div class="tl">
+        <div><b data-k="t1">20+ let</b><span data-k="t1t">na hradě jako dobrovolnice</span></div>
+        <div><b data-k="t2">Celý rok</b><span data-k="t2t">svatby, hry, trhy, dětské dny i festivaly</span></div>
+        <div><b data-k="t3">Odpoj se</b><span data-k="t3t">moje značka pro zážitky bez mobilu. Hrad je první místo, kde je pořádám</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="parta">
+  <div class="wrap">
+    <h2 data-k="v0">Naše parta dobrovolníků</h2>
+    <p class="lead" data-k="v0t">Nic z toho by nebylo bez lidí, kteří sem jezdí ve svém volném čase. Hrají čerty, rytíře, krále i strašidla, pracují s dětmi, vaří, zdobí a staví. Jezdí si sem odpočinout od práce, pohrát si a dělat něco, co má smysl. A právě oni tu vytvářejí tu jedinečnou atmosféru.</p>
+    <p class="quote" style="font-size:clamp(22px,2.6vw,30px);margin:18px 0 0" data-k="v1">Obrovské díky za neskutečnou práci, kterou pro hrad děláte!</p>
+    <div class="pg">
+      <img src="img/v-parta.jpg" alt="" loading="lazy">
+      <img src="img/v-kral.jpg" alt="" loading="lazy">
+      <img src="img/mikulas.jpg" alt="" loading="lazy">
+      <img src="img/v-ohen.jpg" alt="" loading="lazy">
+    </div>
+    <div class="join">
+      <div><h3 data-k="v2">Přidej se k nám</h3><p data-k="v2t">Chceš se připojit k partě, která dělá z tohohle místa něco ještě kouzelnějšího a krásnějšího? Budeme moc rádi. Napiš mi a vymyslíme, s čím bys chtěl nebo chtěla pomoct.</p></div>
+      <a class="btn" href="#kontakt" data-pick="dobrovolnik" data-k="v2c">Chci se přidat</a>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.story{position:relative;color:#fff;padding:110px 0;background:#0f1d14}
+.story>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,22,13,.92) 0%,rgba(8,22,13,.8) 55%,rgba(8,22,13,.55) 100%)}
+.story .wrap{position:relative;z-index:1}
+.story h2{color:#ffd877;max-width:18ch}
+.story .txt{font-size:clamp(20px,2.1vw,24px);font-weight:600;color:#fff;max-width:58ch;margin:22px 0 40px;line-height:1.65;text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.steps div{background:rgba(8,22,13,.7);border-radius:18px;padding:22px}
+.steps b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:24px;color:#ffd877;margin-bottom:6px}
+.steps span{color:#fff;font-size:17px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
+
+<style>
+#videa{background:#fff;color:var(--ink)}
+#videa h2{color:var(--green2)}
+#videa .lead{color:var(--mute)}
+.vrow{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin-top:34px}
+.vrow figure{flex:0 0 min(300px,78vw);margin:0;scroll-snap-align:start}
+.vrow video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block;object-fit:cover}
+.vrow figcaption{margin-top:10px}
+.vrow b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:21px;color:var(--green2)}
+.vrow span{color:var(--ink);font-size:17px}
+.vnav{display:flex;gap:10px;justify-content:flex-end}
+.vnav button{width:48px;height:48px;border-radius:50%;border:0;background:var(--bg2);color:var(--green2);font-size:22px;cursor:pointer}
+</style>
+
+<style>
+.why{background:var(--bg2);color:var(--ink);padding:64px 0}
+.why .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.why h3{font-size:25px;margin-bottom:6px;color:var(--green2)}
+.why p{margin:0;color:var(--ink);font-size:18px}
+@media(max-width:760px){.why .wrap{grid-template-columns:1fr}}
+</style>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 36px;margin-top:56px}
+.card{background:none;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.card div{padding:20px 2px 0;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:24px;color:var(--green2)}
+.card p{margin:0;color:var(--ink);flex:1}
+.more{align-self:flex-start;background:none;border:0;padding:6px 0;font:800 17px 'Source Sans 3',sans-serif;color:var(--green);cursor:pointer;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+@media(max-width:960px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.cards{grid-template-columns:1fr}}
+</style>
+<style>
+#mimo{background:var(--bg2)}
+.mimo{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;margin-top:48px;align-items:start}
+.mimo .ph{display:grid;gap:16px}
+.mimo .ph img{width:100%;height:260px;object-fit:cover;border-radius:20px;display:block}
+.mimo .badge{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;font-size:15px;padding:4px 12px;border-radius:20px}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.svc div{background:#fff;border-radius:20px;padding:22px 24px}
+.svc h3{font-size:22px;color:var(--green2);margin:0 0 10px}
+.svc ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:17px;color:var(--ink)}
+.svc li{padding-left:22px;position:relative}
+.svc li::before{content:'✓';position:absolute;left:0;color:var(--green);font-weight:800}
+.mimo .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;align-items:center}
+@media(max-width:900px){.mimo{grid-template-columns:1fr}.mimo .ph{grid-template-columns:1fr 1fr}.mimo .ph img{height:200px}}
+@media(max-width:620px){.svc{grid-template-columns:1fr}}
+</style>
+
+
+
+<style>
+#komnaty{background:var(--bg2)}
+.rooms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:start;margin-top:36px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-radius:20px;overflow:hidden}
+.gal button{padding:0;border:0;background:none;cursor:pointer;border-radius:12px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .3s}
+.gal button:hover img{transform:scale(1.05)}
+.gal button:first-child{grid-column:span 2;grid-row:span 2}
+.gal button:first-child img{aspect-ratio:auto;height:100%}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:26px 0}
+.facts b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:clamp(34px,4vw,46px);color:var(--green);line-height:1}
+.facts span{color:var(--ink);font-size:17px}
+.rl{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:8px}
+.rl li{padding:12px 0;border-bottom:1px solid var(--line);font-weight:600}
+@media(max-width:860px){.rooms{grid-template-columns:1fr}}
+</style>
+
+<style>
+#probehlo{background:#fff}
+.past{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 32px;margin-top:56px}
+.past figure{margin:0}
+.past img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.past figcaption{padding:16px 2px 0}
+.past b{display:block;font-family:Fraunces,serif;font-weight:600;font-size:22px;color:var(--green2);margin-bottom:4px}
+.past span{color:var(--ink);font-size:17px;line-height:1.5}
+@media(max-width:900px){.past{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.past{grid-template-columns:1fr}}
+</style>
+
+
+<style>
+#parta{background:var(--bg2)}
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:36px 0}
+.pg img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.pg img{aspect-ratio:3/4}
+.join{background:var(--green2);color:#fff;border-radius:20px;padding:28px 30px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.join h3{font-size:26px;color:#ffd877;margin-bottom:6px}
+.join p{margin:0;color:#fff;max-width:62ch}
+@media(max-width:700px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<style>
+.me{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:50px;align-items:start}
+.me img{width:100%;border-radius:50% 50% 24px 24px;aspect-ratio:4/5;object-fit:cover}
+.quote{font-family:Fraunces,serif;font-style:italic;font-size:clamp(26px,3.4vw,40px);line-height:1.2;font-weight:900;color:var(--gold3);margin:14px 0 20px}
+.me p{margin:0 0 14px}
+.tl{display:grid;gap:10px;margin-top:22px}
+.tl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tl b{color:var(--green);font-family:Fraunces,serif;font-weight:600;font-size:21px}
+@media(max-width:860px){.me{grid-template-columns:1fr}.me img{max-width:360px}}
+</style>
+
+<style>
+#mapa{background:var(--bg2)}
+#mapa .grid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:36px}
+.map{border-radius:24px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.addr{font-size:22px;font-weight:800;color:var(--green2);margin:0 0 6px}
+.how{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px}
+.how li{padding:12px 0;border-bottom:1px solid var(--line)}
+.how b{color:var(--green)}
+.mb{display:flex;gap:12px;flex-wrap:wrap}
+.owner{margin-top:50px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.owner>div{border-radius:20px;padding:26px 28px}
+.owner .o1{background:#fff}
+.owner>div{border-radius:24px}
+.owner .o2{background:var(--green2);color:#fff}
+.owner h3{font-size:24px;color:var(--green2);margin-bottom:10px}
+.owner .o2 h3{color:#ffd877}
+.owner p{margin:0 0 10px}
+.owner .o2 p{color:#fff}
+.note{margin-top:32px;font-size:17px;color:var(--mute)}
+@media(max-width:860px){#mapa .grid2,.owner{grid-template-columns:1fr}}
+</style>
+
+<style>
+#kontakt{background:#fff}
+#kontakt .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:50px;margin-top:36px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form .full{grid-column:1/-1}
+label{font-weight:700;font-size:17px;color:var(--green2)}
+input,select,textarea{width:100%;margin-top:6px;background:var(--bg2);border:1px solid transparent;border-radius:12px;padding:12px 14px;color:var(--ink);font:inherit;font-size:17px;min-height:48px}
+textarea{min-height:130px}
+#done{display:none;margin-top:20px;border:2px solid var(--gold);border-radius:16px;padding:20px;background:#fff}
+#done pre{white-space:pre-wrap;font:inherit;background:var(--bg2);padding:14px;border-radius:10px}
+#done .b{display:flex;gap:12px;flex-wrap:wrap}
+.ci div{margin-bottom:22px}
+.ci span{display:block;color:var(--mute);font-size:17px}
+.ci a,.ci strong{font-size:21px;font-weight:800;color:var(--green);text-decoration:none;overflow-wrap:anywhere}
+@media(max-width:860px){#kontakt .grid,form{grid-template-columns:1fr}}
+</style>
+<section id="kontakt">
+  <div class="wrap">
+    <h2 data-k="q0">Napište mi</h2>
+    <p class="lead" data-k="q0t">Popište, co chystáte. Odpovím do 24 hodin a pošlu vám nabídku na míru.</p>
+    <p class="role" data-k="em1">Na Horním hradě Hauenštejn pracuji jako eventová manažerka. Domluvíte se se mnou i na rezervaci hradu pro vaši vlastní akci: oslavu, firemní večírek, teambuilding, sraz nebo cokoli jiného.</p>
+    <div class="grid">
+      <div>
+        <form id="f">
+          <label><span data-k="q1">Jméno</span><input id="jmeno" name="jmeno" required autocomplete="name"></label>
+          <label><span data-k="q2">E-mail nebo telefon</span><input id="kontaktni" name="kontaktni" required></label>
+          <label><span data-k="q3">Co chystáte</span><select id="typ" name="typ"></select></label>
+          <label><span data-k="q4">Termín a počet lidí</span><input id="termin" name="termin"></label>
+          <label class="full"><span data-k="q5">Vaše představa</span><textarea id="zprava" name="zprava"></textarea></label>
+          <div class="full"><button class="btn" type="submit" data-k="q6">Připravit poptávku</button></div>
+        </form>
+        <div id="done">
+          <p data-k="q7">Hotovo. Zkopírujte text a pošlete ho na hrad.hauenstejn@gmail.com, nebo klikněte na Otevřít e-mail.</p>
+          <pre id="out"></pre>
+          <div class="b"><button class="btn" id="copy" type="button" data-k="q8">Zkopírovat text</button><a class="btn o" id="mail" href="mailto:hrad.hauenstejn@gmail.com" data-k="q9">Otevřít e-mail</a></div>
+        </div>
+      </div>
+      <div class="ci">
+        <div><span data-k="i1">E-mail</span><a href="mailto:hrad.hauenstejn@gmail.com">hrad.hauenstejn@gmail.com</a><a href="mailto:sarka@hornihrad.cz">sarka@hornihrad.cz</a></div>
+        <div><span data-k="i2">Telefon a WhatsApp</span><a href="tel:+420775463155">+420 775 463 155</a></div>
+        <div><span data-k="i3">Kde</span><strong data-k="i3t">Horní hrad Hauenštejn, Krásný Les u Ostrova, Krušné hory</strong></div>
+        <div><span data-k="i4">Web hradu</span><a href="https://www.hornihrad.cz">www.hornihrad.cz</a></div>
+        <p style="color:var(--mute)" data-k="i5">Na hradě není signál. Když jsem tam, odpovím přes WhatsApp, jakmile se chytnu internetu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--green2);color:#fff;padding:34px 0 44px;font-size:17px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+img[src$="sv-par.jpg"]{object-position:62% 30%}
+img[src$="vez-noc.jpg"]{object-position:center 12%}
+.role{background:var(--bg2);border-radius:16px;padding:18px 22px;font-weight:600;color:var(--green2);font-size:18px}
+.ci a+a{display:block;margin-top:4px}
+footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+</style>
+<style>
+/* uspořádání 2026-12-18 */
+.offers{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.offer,.offer:first-child{grid-column:auto;display:flex;flex-direction:column}
+.offer img,.offer:first-child img{height:250px;min-height:0;max-height:none}
+.offer .hl{display:none}
+.offer .in{padding:22px 22px 24px;flex:1}
+.offer h3{font-size:23px}
+.offer .pr{font-size:18px}
+@media(max-width:960px){.offers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.offers{grid-template-columns:1fr}}
+.plan2{margin-top:72px}
+.plan2 .sub{font-size:clamp(28px,3.6vw,38px);color:var(--green2);margin:0 0 8px}
+.plan2>p{margin:0;color:var(--ink)}
+.plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin-top:24px}
+.plist details{background:var(--bg2);border-radius:14px;padding:14px 18px}
+.plist summary{cursor:pointer;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:18px;list-style:none}
+.plist summary::-webkit-details-marker{display:none}
+.plist summary::after{content:'+';margin-left:auto;font-weight:800;font-size:22px;color:var(--green)}
+.plist details[open] summary::after{content:'–'}
+.plist .when{color:var(--gold3);font-weight:800;min-width:96px;font-size:16px;text-transform:uppercase;letter-spacing:.03em}
+.plist b{color:var(--green2)}
+.plist .b{background:var(--gold);color:var(--ink);font-weight:800;font-size:14px;padding:2px 10px;border-radius:20px}
+.plist p{margin:10px 0 0;font-size:17px;color:var(--ink)}
+.plan-end{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:24px}
+.plan-end p{font-family:Fraunces,serif;font-weight:600;font-size:clamp(22px,2.6vw,28px);color:var(--green2);margin:0}
+@media(max-width:760px){.plist{grid-template-columns:1fr}}
+.tabs{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.tab{border:0;border-radius:30px;padding:12px 24px;font:800 18px 'Source Sans 3',sans-serif;background:var(--bg2);color:var(--green2);cursor:pointer;min-height:48px}
+.tab.on{background:var(--green2);color:#fff}
+.tp{margin-top:26px}
+#mimo{background:none}
+#mimo .svc div{background:var(--bg2)}
+</style>
+<footer>
+  <img class="flogo" src="img/logo-footer.png" alt="Odpoj se – digitální detox – vypni · zpomal · prožij">
+  <div class="wrap">
+    <span><b style="color:#ffd877">Odpoj se</b> · <span data-k="ft">Digitální detox na hradě Hauenštejn</span></span>
+    <span>Šárka Stolariková Hošmanová · <a href="tel:+420775463155">+420 775 463 155</a><br><a href="mailto:hrad.hauenstejn@gmail.com">hrad.hauenstejn@gmail.com</a> · <a href="mailto:sarka@hornihrad.cz">sarka@hornihrad.cz</a></span>
+    <span style="flex-basis:100%;font-size:16px" data-k="w7">Neoficiální stránky. Oficiální web Horního hradu: www.hornihrad.cz</span>
+  </div>
+</footer>
+
+<style>
+.mbar{display:none}
+@media(max-width:700px){
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+ .mbar a{flex:1;min-height:48px;font-size:17px}
+ body{padding-bottom:76px}
+ .card img{aspect-ratio:16/9}
+ section{padding:64px 0}
+ .hero{padding-bottom:40px;min-height:calc(100svh - 76px)}
+ .nosig{top:78px;right:12px;padding:8px 12px;font-size:17px}
+}
+</style>
+<div class="mbar"><a class="btn o" href="tel:+420775463155" data-k="z1">Zavolat</a><a class="btn" href="#kontakt" data-k="z2">Napsat poptávku</a></div>
+
+<style>
+dialog{border:0;padding:0;border-radius:22px;width:min(980px,calc(100% - 24px));max-height:calc(100svh - 24px);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(15,35,22,.7)}
+.dh{position:relative}
+.dh img{width:100%;aspect-ratio:21/9;max-height:280px;object-fit:cover}
+.dx{position:absolute;top:12px;right:12px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:28px;line-height:1;cursor:pointer;color:var(--ink)}
+.db{padding:26px 30px 34px}
+.db .t{display:inline-block;background:var(--gold);font-weight:800;font-size:15px;padding:4px 12px;border-radius:20px;margin-bottom:10px}
+.db h3{font-size:clamp(28px,4vw,40px);color:var(--green2);margin-bottom:12px}
+.db .intro{font-size:19px;color:var(--ink);font-weight:600;margin:0 0 20px}
+.dcols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px}
+.db h4{font-family:Fraunces,serif;font-weight:600;font-size:20px;color:var(--green);margin:0 0 10px}
+.db ul{margin:0 0 18px;padding-left:1.2em}
+.db li{margin-bottom:8px;font-size:17px}
+.prices{display:grid;gap:8px;margin-bottom:18px}
+.prices div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.prices b{color:var(--gold3);white-space:nowrap}
+.dnote{font-size:17px;color:var(--ink)}
+.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:4px 0 0}
+.dg img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.dg img[src*="/pl-"]{object-fit:contain;background:#16201a}
+.db .bb{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+@media(max-width:1000px){.dcols{grid-template-columns:1fr}}
+@media(max-width:760px){.dg{grid-template-columns:repeat(3,minmax(0,1fr))}.db{padding:20px}}
+</style>
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="dh"><img id="dImg" alt=""><button class="dx" type="button" id="dClose" aria-label="Zavřít">×</button></div>
+  <div class="db" id="dBody"></div>
+</dialog>
+
+<script>
+{
+const OIMG={retreat:'pl-retreat.jpg',silvestr:'pl-silvestr.jpg',noc:'pl-noc.jpg',kostky:'pl-kostky.jpg',paranoia:'pl-paranoia.jpg',svatby:'sv-par.jpg',poukaz:'jidelna.jpg'};
+const IMG={retreat:'v-ohen.jpg',silvestr:'silvestr.jpg',noc:'vez-noc.jpg',poukaz:'jidelna.jpg',paranoia:'larp.jpg',kostky:'kostky.jpg',svatby:'sv-par.jpg',komnaty:'pokoj2.jpg',firmy:'rytir.jpg',pobyt:'okno.jpg',deti:'mikulas.jpg'};
+const GAL={
+ retreat:['pl-retreat.jpg','hrad-dron.jpg','v-ohen.jpg','vez-noc.jpg','okno.jpg'],
+ noc:['pl-noc.jpg','vez-noc.jpg'],
+ svatby:['sv-par.jpg','sv-nevesta.jpg','sv-psi.jpg','sv-tabule.jpg','sv-obrad.jpg','sv-prstynky.jpg','sv-hoste.jpg','sv-oblouk.jpg','sv-sermiri.jpg','sv-sklep.jpg','sv-hostina1.jpg','sv-hostina2.jpg','sv-stan.jpg','sv-sweetbar.jpg','hostina.jpg','trofejni.jpg'],
+ komnaty:['pokoj1.jpg','pokoj2.jpg','pokoj3.jpg','okno.jpg','trofejni.jpg','klenbovna.jpg','jidelna.jpg','hostina.jpg'],
+ silvestr:['pl-silvestr.jpg','hostina.jpg','okno.jpg','pokoj2.jpg'],
+ poukaz:['hrad-dron.jpg','jidelna.jpg','pokoj3.jpg','trofejni.jpg'],
+ paranoia:['pl-paranoia.jpg','rakev.jpg','paranoia.jpg','larp.jpg'],
+ kostky:['pl-kostky.jpg','kostky.jpg','rytir.jpg','trofejni.jpg']
+};
+const ROOMS=['pokoj2.jpg','pokoj1.jpg','pokoj3.jpg','trofejni.jpg','klenbovna.jpg','jidelna.jpg'];
+const PAST=['mikulas.jpg','rakev.jpg','sv-par.jpg','rytir.jpg','slavnosti.jpg','sv-sklep.jpg'];
+
+const L={
+cs:{
+ more:'Co obsahuje',ask:'Poptat',book:'Rezervovat',close:'Zavřít',incl:'Co obsahuje',price:'Cena',photos:'Fotky',
+ what:[
+  ['svatby','Svatby na hradě','Vezměte se tam, kde se lidé brali už před staletími, a dejte hradu ze 13. století nový život. Obřad pod věží, hostina ve sklepení při svíčkách.'],
+  ['pobyt','Pobyty a retreaty bez signálu','Víkendy, kdy se zase uslyšíte myslet. Pro skupiny, jógu, meditace, ženské kruhy i partu přátel.'],
+  ['firmy','Firemní akce a teambuildingy','Vánoční večírky a teambuildingy s psychologickými hrami: Zrádci, Paranoia nebo Republika Hauenštejn.'],
+  ['paranoia','Hry a LARP','Paranoia, moje vlastní vražedná hra, a herní víkendy Kostky & meče s deskovkami, Dračím doupětem a šermem.'],
+  ['deti','Dětské dny a slavnosti','Mikuláš s čertem a andělem, čarodějnice, dětské dny se stanovišti. Hrad plný dětí a kostýmů.'],
+  ['silvestr','Silvestr na hradě','Dvě noci, program, raut, ohňová show a ohňostroj nad Krušnými horami.']
+ ],
+ offers:[
+  ['silvestr','Last minute','Silvestr na hradě','Volný je vytápěný pokoj pro 12 lidí a pokoje s kamny pro dalších 15. S programem, nebo bez.','Teď se slevou – cenu ráda pošlu e-mailem'],
+  ["noc", "Vánoční dárek pro dva", "Noc na věži", "Romantické pozorování hvězd z hradní věže, daleko od světel měst. Ideální dárek pro páry.", "3 500 Kč za zážitek pro 2"],
+  ['kostky','29.–31. 1. 2027','Kostky & meče','Herní víkend na hradě: deskovky, Dračí doupě, LARP a historická lukostřelba.','4 000 Kč / osoba'],
+  ['paranoia','26.–28. 2. 2027','Paranoia – Krvavá svatba 2.0','Víkendová vražedná hra naživo. Jen jeden z hostů se svítání nedožije – a vrah sedí u stolu s vámi.','6 000 Kč / osoba'],
+  ["retreat", "9.–11. 4. 2027 · Novinka", "Odpoj se: jarní očista na hradě", "Tři dny ticha uprostřed lesů Krušných hor. Bez signálu: ranní meditace, otužování, terapie křikem, oheň, kruh, workshop a hvězdy z věže. Pro ženy i pro muže.", "Cenu a slevu ráda pošlu e-mailem"],
+  ['svatby','Termíny 2027','Svatby na hradě','Obřad pod věží, hostina ve sklepení, ubytování pro hosty. Výzdoba, koordinace, ozvučení, sweet bar i fotograf.','Vše na poptání – přizpůsobíme se vašemu rozpočtu'],
+  ['poukaz','Kdykoli · i jako dárek','Víkend nebo 3 dny na hradě','2 noci s plnou penzí a místními specialitami. Přijeďte sami, nebo to darujte jako poukaz.','3 000 Kč / os. (všední dny) · 3 500 Kč (víkend)']
+ ],
+ past:[
+  ['Mikulášské trhy 2026','Mikuláš, čerti a andělé, vánoční trh a balíčky pro víc než sto dětí.'],
+  ['Paranoia – Krvavá svatba','Moje vlastní vražedná hra se živými herci, hostinou a vyšetřováním ve sklepení.'],
+  ['Svatby na hradě','Obřady pod věží i v zahradě. Všechny svatby dopadly na jedničku.'],
+  ['Šermíři a LARP','Souboje v brnění, historická lukostřelba a živé hry na nádvoří.'],
+  ['Hornohradské slavnosti','Divadlo, kejklíři, stezka odvahy, workshopy a hudba až do noci.'],
+  ['Hostiny ve sklepení','Dlouhé tabule pod gotickou klenbou, svíčky a jídlo od našeho kuchaře.']
+ ],
+ types:[['svatba','Svatba'],['mimo','Služby mimo hrad (ozvučení, výzdoba, půjčovna, hry)'],['pobyt','Pobyt / retreat bez signálu'],['firma','Firemní akce / teambuilding'],['silvestr','Silvestr na hradě'],['poukaz','Dárkový poukaz'],['kostky','Kostky & meče'],['paranoia','Paranoia – Krvavá svatba 2.0'],['dobrovolnik','Chci se přidat k partě dobrovolníků'],['jine','Něco jiného']],
+ msg:['Poptávka z webu odpojse.cz','Jméno','Kontakt','Akce','Termín a počet lidí','Zkopírováno'],
+ D:{
+  svatby:{t:'Svatby',h:'Svatba na hradě ze 13. století',i:'Na tomhle hradě ze 13. století se během staletí odehrála spousta krásných sňatků. Každý pár, který si tu dnes řekne ano, navazuje na tuhle tradici a dává hradu nový život. Malé i velké svatby na míru. Obřad pod věží, v arboretu nebo na nádvoří, hostina v hodovně nebo ve sklepení při svíčkách a ubytování pro vás i hosty přímo na hradě. Svatby dělám spolu s manželem Vládíkem a všechny, které jsme tu vedli, dopadly na jedničku. Termíny na rok 2027 už rezervujeme.',
+   inc:['Celý hrad jen pro vás na celý víkend','Místa pro obřad: pod věží, na nádvoří, v arboretu, v zahradě','Hostina v hodovně, trofejním sále nebo ve sklepení','Ubytování až pro 90 hostů','Výzdoba, svatební tabule a slavobrána na míru','Koordinace celého dne, ozvučení a moderování','Fotokoutky, dětský koutek a hlídání dětí','Sweet bar, šermíři se špalírem z mečů, ohnivá show','Květinová výzdoba na míru a fotograf i s dronem'],
+   p:[['Všechny služby','na poptání'],['Cena','vše dohodou'],['Váš rozpočet','rádi se mu přizpůsobíme']],
+   n:'Postarám se hlavně o doplňkové služby: výzdobu, svatební tabule, koordinaci, ozvučení, fotokoutky, dětský koutek a sweet bar. Zajistíme i květinovou výzdobu na míru a fotografa. Napište mi a připravím nabídku podle vašeho rozpočtu.'},
+  silvestr:{t:'31. 12. 2026 – 2. 1. 2027',h:'Silvestr na hradě',i:'Oslavte konec roku se svou partou na opravdovém hradě uprostřed lesa. Last minute je volný vytápěný pokoj pro 12 lidí a pokoje s kamny pro dalších 15.',
+   inc:['2 noci přímo na hradě','Hra Zrádci hradu Hauenštejn','Silvestrovský raut, brunche a teplá večeře','Ohňostroj a ohnivá show','Hudba, lukostřelba a LARP','Varianta bez programu: jen ubytování, slavíte po svém','Na hradě točíme pivo, máme medovinu i pálenky. Vlastní pití si můžete přivézt.'],
+   p:[['S programem i bez programu','teď se slevou'],['Cena','ráda pošlu e-mailem']],
+   n:'Místo drží ten, kdo zaplatí první. Klidně přijeďte v kostýmech!'},
+  noc:{"t": "Vánoční dárek pro dva", "h": "Noc na věži", "i": "Speciální vánoční dárek pro zamilované. Vystoupáte na hradní věž, kde neruší žádná světla měst, a celou noc budete mít nebe jen pro sebe. Profesionální hvězdářský dalekohled, krátké zaučení a povídání o tom, kde co na obloze najdete. K tomu košík s medovinou a dobrotami a matrace s dekami, abyste mohli usnout pod hvězdami.", "inc": ["Noc na hradní věži jen pro vás dva", "Profesionální hvězdářský dalekohled", "Zaučení a povídání o hvězdách: co, kde a kdy uvidíte", "Košík s medovinou a dobrotami na večer", "Matrace a deky na noc pod hvězdami", "Poukaz se jménem pošlu e-mailem, hotový k vytištění"], "p": [["Zážitek pro 2 osoby", "3 500 Kč"]], "n": "Termín domluvíme podle počasí, aby byla jasná obloha."},
+  poukaz:{t:'Dárkový poukaz',h:'3 dny na hradě jako dárek',i:'Nestihli jste koupit dárek? Darujte víkend nebo pár dní na středověkém hradě uprostřed lesů, kde mobil nechytá signál. Termín si obdarovaný vybere sám, přes týden i o víkendu.',
+   inc:['2 noci a 3 dny na hradě','Plná penze: snídaně, oběd s polévkou a večeře','Místní a regionální speciality od našeho kuchaře','Vstup do celého hradu, arboreta a kaple','Poukaz se jménem pošlu e-mailem, hotový k vytištění'],
+   p:[['Všední dny','3 000 Kč / osoba'],['Víkend','3 500 Kč / osoba']],
+   n:'Ubytování je ve sdílených hradních komnatách. Termín domluvíme podle volných míst.'},
+  kostky:{t:'29.–31. 1. 2027',h:'Kostky & meče',i:'Nekupuj další deskovku, kup zážitek. Herní víkend na středověkém hradě s lidmi, kteří hrají jako ty. Přivez svou oblíbenou hru, dalších 100+ tu čeká.',
+   inc:['Pátek až neděle, 2 noci na hradě','Jídlo po celý víkend','Přes 100 deskových her','Dračí doupě s pány jeskyně','LARP a kostýmy vítány','Šerm a historická lukostřelba','I jako dárkový poukaz'],
+   p:[['Celý víkend vč. jídla a ubytování','4 000 Kč / osoba']],
+   n:'Hra probíhá v češtině.'},
+  retreat:{"t": "9.–11. dubna 2027", "h": "Odpoj se: jarní očista na hradě", "i": "Tři dny ticha uprostřed lesů Krušných hor. Na hradě není signál ani internet, takže se odpojíte sami. Vyčistíte si hlavu, odložíte stres a konečně vypnete. „Cesta k sobě nevede přes obrazovku. Vede lesem, tichem a světlem ohně.“", "inc": ["Pátek až neděle, 2 noci v hradních komnatách", "Ranní meditace", "Otužování v ledovém bazénku", "Terapie křikem", "Páteční večeře, sobotní snídaně a oběd, nedělní snídaně", "Sobotní večeři si uvaříme společně na ohni", "Tvořivý workshop: něco si vyrobíte vlastníma rukama", "Večerní kruh u ohně a zpěv", "Pálení lístečků s tím, čeho se chcete zbavit", "Hvězdy z věže dalekohledem, bez světelného šumu", "Ticho, les a čas pro sebe"], "p": [["Celý víkend s ubytováním a jídlem", "cenu a slevu ráda pošlu e-mailem"]], "n": "Pro ženy i pro muže. Počet míst je omezený."},
+  paranoia:{t:'26.–28. 2. 2027',h:'Paranoia – Krvavá svatba 2.0',i:'Svatba na hradě Hauenštejn kdesi v 19. století. Hostina, svíce, víno a tanec až do rána. Jen jeden z hostů se svítání nedožije – a vrah sedí u stolu s vámi. Moje vlastní hra, která se nehraje nikde jinde.',
+   inc:['Pátek večer až neděle 12:00, 2 noci na hradě','Živí herci: postavy, svědci i podezřelí','Tvoje role a tajemství předem e-mailem, kostým 19. století vítán','Vyšetřování ve sklepení, v kapli i v lese','Páteční svatební hostina a jídlo all inclusive','V neděli se odhalí pravda a vyhlásí vítěz','Přijeďte s partou i sami, i jako teambuilding'],
+   p:[['Celý víkend all inclusive','6 000 Kč / osoba']],
+   n:'Počet míst je omezený. Hra probíhá v češtině. I jako dárkový poukaz.'},
+  komnaty:{t:'Ubytování',h:'Komnaty a sály',i:'Spíte přímo na hradě, ve sdílených komnatách pro skupiny. Každá skupina má komnatu jen pro sebe, cizí lidi vám nepřidáme.',
+   inc:['Komnaty pro 5 až 15 lidí','Renovované komnaty s vlastní koupelnou','Komnaty vytápěné kamny pro ty, kdo chtějí atmosféru','V zimě 70 lůžek, v létě až 90','Trofejní sál, hodovní sál, klenbovna a sklepení','Nově zrekonstruovaná kuchyně a vlastní kuchař','Grilování na hradní „lokomotivě“, v létě stanování'],
+   p:[['Ubytování','od 420 Kč / os. / noc'],['Plná penze','na dotaz']],
+   n:'Pošlete mi termín a počet lidí a připravím nabídku.'},
+  firmy:{t:'Pro firmy',h:'Firemní akce a teambuildingy',i:'Vánoční večírky a teambuildingy, na které se ve firmě vzpomíná. Celý hrad jen pro vás, ubytování, jídlo i program.',
+   inc:['Zrádci hradu Hauenštejn','Paranoia – vražedná hra pro tým','Republika Hauenštejn','Šermíři, lukostřelba, ohnivá show','Raut nebo plná penze, ubytování pro 70–90 lidí'],p:[['Cena','podle rozsahu, na dotaz']],n:'Napište mi termín a počet lidí.'},
+  pobyt:{t:'Digitální detox',h:'Pobyty a retreaty bez signálu',i:'Hrad, kde mobil nechytá signál. Ideální pro retreaty, jógu, meditace, ženské kruhy nebo partu přátel, která si chce opravdu odpočinout.',
+   inc:['Ubytování v hradních komnatách','Plná penze nebo vlastní kuchyně','Sály pro cvičení a setkání','Les, arboretum, ticho a oheň'],p:[['Cena','na dotaz']],n:'Ráda pomůžu s programem.'},
+  deti:{t:'Pro rodiny',h:'Dětské dny a slavnosti',i:'Hrad plný dětí, smíchu a kostýmů. Pořádám dětské dny, Mikuláše, čarodějnice i dětské dny pro firmy.',
+   inc:['Stanoviště s úkoly a pohádkovými bytostmi','Mikuláš, čert a anděl','Dílničky a hry','Dětské dny pro firmy na míru'],p:[['Cena','na dotaz']],n:'Napište mi, co chystáte.'}
+ }
+},
+de:{
+ more:'Was ist dabei',ask:'Anfragen',book:'Buchen',close:'Schließen',incl:'Was ist dabei',price:'Preis',photos:'Fotos',
+ what:[
+  ['svatby','Hochzeiten auf der Burg','Heiraten Sie dort, wo schon vor Jahrhunderten geheiratet wurde, und schenken Sie der Burg aus dem 13. Jahrhundert neues Leben. Trauung unter dem Turm, Festmahl im Keller bei Kerzenlicht.'],
+  ['pobyt','Aufenthalte und Retreats ohne Empfang','Wochenenden, an denen man sich wieder denken hört. Für Gruppen, Yoga, Meditation, Frauenkreise und Freunde.'],
+  ['firmy','Firmenevents und Teambuildings','Weihnachtsfeiern und Teambuildings mit psychologischen Spielen: Die Verräter, Paranoia oder Republik Hauenstein.'],
+  ['paranoia','Spiele und LARP','Paranoia, mein eigenes Krimispiel, und Spielewochenenden „Würfel & Schwerter“ mit Brettspielen, Rollenspiel und Fechten.'],
+  ['deti','Kinderfeste und Burgfeste','Nikolaus mit Engel und Teufel, Walpurgisnacht, Kinderfeste mit Stationen. Eine Burg voller Kinder und Kostüme.'],
+  ['silvestr','Silvester auf der Burg','Zwei Nächte, Programm, Buffet, Feuershow und Feuerwerk über dem Erzgebirge.']
+ ],
+ offers:[
+  ['silvestr','Last Minute','Silvester auf der Burg','Frei: ein beheiztes Zimmer für 12 Personen und Ofenzimmer für 15 weitere. Mit oder ohne Programm.','Jetzt mit Rabatt – Preis gern per E-Mail'],
+  ["noc", "Weihnachtsgeschenk für zwei", "Eine Nacht auf dem Turm", "Romantische Sternbeobachtung vom Burgturm, weit weg vom Licht der Städte. Das ideale Geschenk für Paare.", "3 500 CZK für das Erlebnis zu zweit"],
+  ['kostky','29.–31. 1. 2027','Würfel & Schwerter','Spielewochenende auf der Burg: Brettspiele, Rollenspiel, LARP und historisches Bogenschießen.','4 000 CZK pro Person'],
+  ['paranoia','26.–28. 2. 2027','Paranoia – Blutige Hochzeit 2.0','Live-Krimispiel übers Wochenende. Ein Gast erlebt den Morgen nicht – und der Mörder sitzt mit Ihnen am Tisch.','6 000 CZK pro Person'],
+  ["retreat", "9.–11. 4. 2027 · Neu", "Abschalten: Frühjahrskur auf der Burg", "Drei Tage Stille mitten in den Wäldern des Erzgebirges. Ohne Empfang: Morgenmeditation, Eisbaden, Schrei-Therapie, Feuer, Kreis, Workshop und Sterne vom Turm. Für Frauen und Männer.", "Preis und Rabatt gern per E-Mail"],
+  ['svatby','Termine 2027','Hochzeiten auf der Burg','Trauung unter dem Turm, Festmahl im Keller, Unterkunft für die Gäste. Dekoration, Koordination, Beschallung, Sweet Bar und Fotograf.','Alles auf Anfrage – wir passen uns Ihrem Budget an'],
+  ['poukaz','Jederzeit · auch als Geschenk','Wochenende oder 3 Tage auf der Burg','2 Nächte mit Vollpension und regionalen Spezialitäten. Selbst kommen oder als Gutschein verschenken.','3 000 CZK p. P. (unter der Woche) · 3 500 CZK (Wochenende)']
+ ],
+ past:[
+  ['Nikolausmarkt 2026','Nikolaus, Teufel und Engel, Weihnachtsmarkt und Päckchen für über hundert Kinder.'],
+  ['Paranoia – Blutige Hochzeit','Mein eigenes Krimispiel mit Schauspielern, Festmahl und Ermittlungen im Keller.'],
+  ['Hochzeiten auf der Burg','Trauungen unter dem Turm und im Garten. Alle Hochzeiten waren ein voller Erfolg.'],
+  ['Fechter und LARP','Kämpfe in Rüstung, historisches Bogenschießen und Live-Spiele im Burghof.'],
+  ['Hauensteiner Festspiele','Theater, Gaukler, Mutprobe, Workshops und Musik bis in die Nacht.'],
+  ['Festmahle im Keller','Lange Tafeln unter dem gotischen Gewölbe, Kerzen und Essen von unserem Koch.']
+ ],
+ types:[['svatba','Hochzeit'],['mimo','Leistungen außerhalb der Burg (Ton, Deko, Verleih, Spiele)'],['pobyt','Aufenthalt / Retreat ohne Empfang'],['firma','Firmenevent / Teambuilding'],['silvestr','Silvester auf der Burg'],['poukaz','Geschenkgutschein'],['kostky','Würfel & Schwerter'],['paranoia','Paranoia – Blutige Hochzeit 2.0'],['dobrovolnik','Ich möchte als Freiwillige/r mitmachen'],['jine','Etwas anderes']],
+ msg:['Anfrage über odpojse.cz','Name','Kontakt','Event','Termin und Personen','Kopiert'],
+ D:{
+  svatby:{t:'Hochzeiten',h:'Hochzeit auf einer Burg aus dem 13. Jahrhundert',i:'Auf dieser Burg aus dem 13. Jahrhundert fanden über die Jahrhunderte viele schöne Hochzeiten statt. Jedes Paar, das sich hier heute das Jawort gibt, setzt diese Tradition fort und schenkt der Burg neues Leben. Kleine und große Hochzeiten nach Maß. Trauung unter dem Turm, im Arboretum oder im Burghof, Festmahl im Saal oder im Keller bei Kerzenlicht und Unterkunft für Sie und Ihre Gäste direkt auf der Burg. Hochzeiten organisiere ich zusammen mit meinem Mann Vládík, und alle bisherigen waren ein voller Erfolg. Termine für 2027 nehmen wir schon an.',
+   inc:['Die ganze Burg nur für Sie, ein ganzes Wochenende','Orte für die Trauung: unter dem Turm, im Burghof, im Arboretum, im Garten','Festmahl im Speisesaal, Trophäensaal oder Gewölbekeller','Unterkunft für bis zu 90 Gäste','Dekoration, Hochzeitstafel und Blumenbogen nach Maß','Koordination des ganzen Tages, Beschallung und Moderation','Fotoecken, Kinderecke und Kinderbetreuung','Sweet Bar, Fechter mit Schwertspalier, Feuershow','Blumendekoration nach Maß und Fotograf auch mit Drohne'],
+   p:[['Alle Leistungen','auf Anfrage'],['Preis','nach Vereinbarung'],['Ihr Budget','wir passen uns gern an']],
+   n:'Ich kümmere mich vor allem um die Zusatzleistungen: Dekoration, Hochzeitstafel, Koordination, Beschallung, Fotoecken, Kinderecke und Sweet Bar. Auch Blumendekoration nach Maß und einen Fotografen organisieren wir. Schreiben Sie mir, ich erstelle ein Angebot nach Ihrem Budget.'},
+  silvestr:{t:'31. 12. 2026 – 2. 1. 2027',h:'Silvester auf der Burg',i:'Feiern Sie den Jahreswechsel mit Ihren Freunden auf einer echten Burg mitten im Wald. Last Minute frei: ein beheiztes Zimmer für 12 Personen und Ofenzimmer für 15 weitere.',
+   inc:['2 Nächte direkt auf der Burg','Spiel „Die Verräter der Burg Hauenstein“','Silvesterbuffet, Brunch und warmes Abendessen','Feuerwerk und Feuershow','Musik, Bogenschießen und LARP','Ohne Programm: nur Unterkunft, Sie feiern auf Ihre Art','Wir zapfen Bier, haben Met und Schnaps. Eigene Getränke sind erlaubt.'],
+   p:[['Mit oder ohne Programm','jetzt mit Rabatt'],['Preis','gern per E-Mail']],
+   n:'Der Platz gehört dem, der zuerst bezahlt. Gern auch im Kostüm!'},
+  noc:{"t": "Weihnachtsgeschenk für zwei", "h": "Eine Nacht auf dem Turm", "i": "Ein besonderes Weihnachtsgeschenk für Verliebte. Sie steigen auf den Burgturm, wo kein Stadtlicht stört, und haben den Nachthimmel ganz für sich. Ein professionelles Teleskop, eine kurze Einführung und eine kleine Himmelskunde, was Sie wo am Himmel finden. Dazu ein Korb mit Met und Leckereien sowie Matratzen und Decken, damit Sie unter den Sternen einschlafen können.", "inc": ["Eine Nacht auf dem Burgturm nur für Sie zwei", "Professionelles Teleskop", "Einführung und Himmelskunde: was, wo und wann Sie sehen", "Korb mit Met und Leckereien für den Abend", "Matratzen und Decken für die Nacht unter den Sternen", "Gutschein mit Namen per E-Mail, fertig zum Ausdrucken"], "p": [["Erlebnis für 2 Personen", "3 500 CZK"]], "n": "Den Termin vereinbaren wir je nach Wetter, damit der Himmel klar ist."},
+  poukaz:{t:'Geschenkgutschein',h:'3 Tage auf der Burg schenken',i:'Noch kein Geschenk? Schenken Sie ein paar Tage auf einer mittelalterlichen Burg mitten im Wald, wo das Handy keinen Empfang hat. Den Termin wählt der Beschenkte selbst, unter der Woche oder am Wochenende.',
+   inc:['2 Nächte und 3 Tage auf der Burg','Vollpension: Frühstück, Mittagessen mit Suppe und Abendessen','Regionale Spezialitäten von unserem Koch','Eintritt in die ganze Burg, das Arboretum und die Kapelle','Gutschein mit Namen per E-Mail, fertig zum Ausdrucken'],
+   p:[['Unter der Woche','3 000 CZK pro Person'],['Wochenende','3 500 CZK pro Person']],
+   n:'Die Unterkunft ist in gemeinsamen Burgzimmern. Den Termin vereinbaren wir nach Verfügbarkeit.'},
+  kostky:{t:'29.–31. 1. 2027',h:'Würfel & Schwerter',i:'Ein Spielewochenende auf einer mittelalterlichen Burg mit Leuten, die so spielen wie du. Bring dein Lieblingsspiel mit, über 100 weitere warten hier.',
+   inc:['Freitag bis Sonntag, 2 Nächte auf der Burg','Essen am ganzen Wochenende','Über 100 Brettspiele','Rollenspiel mit Spielleitern','LARP, Kostüme willkommen','Fechten und historisches Bogenschießen','Auch als Geschenkgutschein'],
+   p:[['Ganzes Wochenende inkl. Essen und Unterkunft','4 000 CZK pro Person']],
+   n:'Das Spiel läuft auf Tschechisch.'},
+  retreat:{"t": "9.–11. April 2027", "h": "Abschalten: Frühjahrskur auf der Burg", "i": "Drei Tage Stille mitten in den Wäldern des Erzgebirges. Auf der Burg gibt es weder Handyempfang noch Internet – das Abschalten passiert von selbst. Kopf frei bekommen, Stress ablegen und endlich abschalten. „Der Weg zu dir selbst führt nicht über den Bildschirm. Er führt durch den Wald, die Stille und das Licht des Feuers.“", "inc": ["Freitag bis Sonntag, 2 Nächte in den Burgzimmern", "Morgenmeditation", "Eisbaden im kalten Becken", "Schrei-Therapie", "Fr Abendessen, Sa Frühstück und Mittagessen, So Frühstück", "Das Abendessen am Samstag kochen wir gemeinsam am Feuer", "Kreativ-Workshop: etwas mit eigenen Händen gestalten", "Abendlicher Kreis am Feuer und Singen", "Zettel verbrennen mit allem, was Sie loslassen möchten", "Sterne vom Turm durchs Teleskop, ohne Lichtverschmutzung", "Stille, Wald und Zeit für sich"], "p": [["Ganzes Wochenende mit Unterkunft und Essen", "Preis und Rabatt gern per E-Mail"]], "n": "Für Frauen und Männer. Die Plätze sind begrenzt. Das Programm findet auf Tschechisch statt."},
+  paranoia:{t:'26.–28. 2. 2027',h:'Paranoia – Blutige Hochzeit 2.0',i:'Eine Hochzeit auf Burg Hauenstein irgendwann im 19. Jahrhundert. Festmahl, Kerzen, Wein und Tanz bis zum Morgen. Nur ein Gast erlebt den Sonnenaufgang nicht – und der Mörder sitzt mit Ihnen am Tisch. Mein eigenes Spiel, das nirgendwo sonst gespielt wird.',
+   inc:['Freitagabend bis Sonntag 12 Uhr, 2 Nächte auf der Burg','Schauspieler: Figuren, Zeugen und Verdächtige','Ihre Rolle und Ihr Geheimnis vorab per E-Mail','Ermittlungen im Keller, in der Kapelle und im Wald','Hochzeitsfestmahl am Freitag und Essen all inclusive','Am Sonntag wird die Wahrheit enthüllt','Mit Freunden oder allein, auch als Teambuilding'],
+   p:[['Ganzes Wochenende all inclusive','6 000 CZK pro Person']],
+   n:'Begrenzte Plätze. Das Spiel läuft auf Tschechisch. Auch als Gutschein.'},
+  komnaty:{t:'Unterkunft',h:'Burgzimmer und Säle',i:'Sie schlafen direkt auf der Burg, in gemeinsamen Zimmern für Gruppen. Jede Gruppe hat ihr Zimmer für sich, wir legen keine Fremden dazu.',
+   inc:['Zimmer für 5 bis 15 Personen','Renovierte Zimmer mit eigenem Bad','Ofenzimmer für echte Burgatmosphäre','Im Winter 70 Betten, im Sommer bis 90','Trophäensaal, Speisesaal, Gewölbesaal und Keller','Neue Küche und eigener Koch','Grillen auf der Burg-„Lokomotive“, im Sommer Zelten'],
+   p:[['Unterkunft','ab 420 CZK p. P. / Nacht'],['Vollpension','auf Anfrage']],
+   n:'Schicken Sie mir Termin und Personenzahl, ich erstelle Ihnen ein Angebot.'},
+  firmy:{t:'Für Firmen',h:'Firmenevents und Teambuildings',i:'Weihnachtsfeiern und Teambuildings, an die man sich erinnert. Die ganze Burg nur für Sie, mit Unterkunft, Essen und Programm.',
+   inc:['Die Verräter der Burg Hauenstein','Paranoia – Krimispiel fürs Team','Republik Hauenstein','Fechter, Bogenschießen, Feuershow','Buffet oder Vollpension, Unterkunft für 70–90 Personen'],p:[['Preis','je nach Umfang, auf Anfrage']],n:'Schreiben Sie mir Termin und Personenzahl.'},
+  pobyt:{t:'Digital Detox',h:'Aufenthalte und Retreats ohne Empfang',i:'Eine Burg ohne Handyempfang. Ideal für Retreats, Yoga, Meditation, Frauenkreise oder Freunde, die wirklich abschalten wollen.',
+   inc:['Unterkunft in Burgzimmern','Vollpension oder eigene Küche','Säle für Übungen und Treffen','Wald, Arboretum, Stille und Feuer'],p:[['Preis','auf Anfrage']],n:'Gern helfe ich beim Programm.'},
+  deti:{t:'Für Familien',h:'Kinderfeste und Burgfeste',i:'Eine Burg voller Kinder, Lachen und Kostüme. Ich organisiere Kinderfeste, Nikolaus, Walpurgisnacht und Kinderfeste für Firmen.',
+   inc:['Stationen mit Aufgaben und Märchenwesen','Nikolaus, Teufel und Engel','Bastelwerkstätten und Spiele','Kinderfeste für Firmen nach Maß'],p:[['Preis','auf Anfrage']],n:'Schreiben Sie mir, was Sie planen.'}
+ }
+},
+en:{
+ more:"What's included",ask:'Enquire',book:'Book',close:'Close',incl:"What's included",price:'Price',photos:'Photos',
+ what:[
+  ['svatby','Castle weddings','Marry where couples married centuries ago and give a 13th-century castle new life. Ceremony under the tower, candlelit feast in the cellar.'],
+  ['pobyt','Stays and retreats with no signal','Weekends where you can hear yourself think again. For groups, yoga, meditation, women\'s circles and friends.'],
+  ['firmy','Company events and team building','Christmas parties and team building with psychological games: Traitors, Paranoia or the Republic of Hauenstein.'],
+  ['paranoia','Games and LARP','Paranoia, my own murder-mystery game, and “Dice & Swords” game weekends with board games, role-play and fencing.'],
+  ['deti','Children\'s days and festivals','St Nicholas with an angel and a devil, witches\' night, children\'s days with activity stations.'],
+  ['silvestr','New Year\'s Eve at the castle','Two nights, a programme, buffet, fire show and fireworks over the Ore Mountains.']
+ ],
+ offers:[
+  ['silvestr','Last minute','New Year\'s Eve at the castle','Still free: a heated room for 12 people and stove-heated rooms for 15 more. With or without programme.','Now discounted – I\'ll gladly e-mail you the price'],
+  ["noc", "Christmas gift for two", "A Night on the Tower", "Romantic stargazing from the castle tower, far from city lights. The perfect gift for couples.", "3,500 CZK for the experience for 2"],
+  ['kostky','29–31 Jan 2027','Dice & Swords','Game weekend at the castle: board games, role-play, LARP and historical archery.','CZK 4,000 per person'],
+  ['paranoia','26–28 Feb 2027','Paranoia – Bloody Wedding 2.0','A live murder-mystery weekend. One guest won\'t see the dawn – and the killer sits at your table.','CZK 6,000 per person'],
+  ["retreat", "9–11 Apr 2027 · New", "Unplug: a spring cleanse at the castle", "Three days of silence deep in the forests of the Ore Mountains. No signal: morning meditation, ice plunge, scream therapy, fire, a circle, a workshop and stars from the tower. For women and men.", "Price and discount by e-mail"],
+  ['svatby','2027 dates','Castle weddings','Ceremony under the tower, a feast in the cellar, rooms for guests. Decoration, coordination, sound, sweet bar and photographer.','All on request – we adapt to your budget'],
+  ['poukaz','Any time · also as a gift','A weekend or 3 days at the castle','2 nights with full board and local specialities. Come yourself or give it as a voucher.','CZK 3,000 pp (weekdays) · CZK 3,500 (weekend)']
+ ],
+ past:[
+  ['St Nicholas market 2026','St Nicholas, devils and angels, a Christmas market and gifts for over a hundred children.'],
+  ['Paranoia – Bloody Wedding','My own murder-mystery game with actors, a feast and an investigation in the cellar.'],
+  ['Castle weddings','Ceremonies under the tower and in the garden. Every wedding was a great success.'],
+  ['Knights and LARP','Fights in armour, historical archery and live games in the courtyard.'],
+  ['Hauenstein festival','Theatre, jugglers, a courage trail, workshops and music late into the night.'],
+  ['Feasts in the cellar','Long tables under the Gothic vault, candles and food from our cook.']
+ ],
+ types:[['svatba','Wedding'],['mimo','Services beyond the castle (sound, decor, rentals, games)'],['pobyt','Stay / retreat with no signal'],['firma','Company event / team building'],['silvestr','New Year\'s Eve at the castle'],['poukaz','Gift voucher'],['kostky','Dice & Swords'],['paranoia','Paranoia – Bloody Wedding 2.0'],['dobrovolnik','I want to join the volunteers'],['jine','Something else']],
+ msg:['Enquiry from odpojse.cz','Name','Contact','Event','Date and people','Copied'],
+ D:{
+  svatby:{t:'Weddings',h:'A wedding at a 13th-century castle',i:'Over the centuries, this 13th-century castle has seen many beautiful weddings. Every couple who says yes here today carries on that tradition and gives the castle new life. Small and large weddings made to measure. Ceremony under the tower, in the arboretum or courtyard, a feast in the hall or in the candlelit cellar, and rooms for you and your guests right in the castle. I run weddings with my husband Vládík, and every one so far has been a great success. We are already taking 2027 dates.',
+   inc:['The whole castle just for you for a weekend','Ceremony spots: under the tower, courtyard, arboretum, garden','Feast in the banquet hall, trophy hall or cellar','Accommodation for up to 90 guests','Decoration, wedding table and arch made to measure','Coordination of the whole day, sound and MC','Photo corners, kids\' corner and childcare','Sweet bar, knights with a sword arch, fire show','Custom flowers and a photographer, drone included'],
+   p:[['All services','on request'],['Price','by agreement'],['Your budget','we\'ll gladly adapt to it']],
+   n:'I mainly take care of the extras: decoration, wedding tables, coordination, sound, photo corners, a kids\' corner and a sweet bar. We can also arrange custom flowers and a photographer. Write to me and I\'ll prepare an offer to suit your budget.'},
+  silvestr:{t:'31 Dec 2026 – 2 Jan 2027',h:'New Year\'s Eve at the castle',i:'See in the new year with your friends at a real castle in the middle of the forest. Last minute: a heated room for 12 and stove-heated rooms for 15 more.',
+   inc:['2 nights in the castle','The “Traitors of Hauenstein” game','New Year\'s buffet, brunches and a hot dinner','Fireworks and a fire show','Music, archery and LARP','Without programme: just the rooms, celebrate your way','We have beer on tap, mead and spirits. You may bring your own drinks.'],
+   p:[['With or without programme','now discounted'],['Price','gladly by e-mail']],
+   n:'The first to pay gets the place. Costumes welcome!'},
+  noc:{"t": "Christmas gift for two", "h": "A Night on the Tower", "i": "A special Christmas gift for couples. You climb the castle tower, where no city lights get in the way, and have the night sky all to yourselves. A professional telescope, a short introduction and a little talk about what you can find where in the sky. Plus a basket with mead and treats, and mattresses with blankets so you can fall asleep under the stars.", "inc": ["A night on the castle tower just for the two of you", "Professional telescope", "Introduction and stargazing talk: what, where and when to look", "Basket with mead and treats for the evening", "Mattresses and blankets for a night under the stars", "Named voucher sent by e-mail, ready to print"], "p": [["Experience for 2", "3,500 CZK"]], "n": "We agree the date according to the weather, so the sky is clear."},
+  poukaz:{t:'Gift voucher',h:'Give 3 days at a castle',i:'Missed the gift? Give a few days at a medieval castle deep in the forest, where phones get no signal. The recipient picks the date, weekday or weekend.',
+   inc:['2 nights and 3 days at the castle','Full board: breakfast, lunch with soup and dinner','Local specialities from our cook','Entry to the whole castle, arboretum and chapel','Named voucher sent by e-mail, ready to print'],
+   p:[['Weekdays','CZK 3,000 per person'],['Weekend','CZK 3,500 per person']],
+   n:'Accommodation is in shared castle chambers. The date is agreed by availability.'},
+  kostky:{t:'29–31 Jan 2027',h:'Dice & Swords',i:'A game weekend at a medieval castle with people who play like you. Bring your favourite game, 100+ more are waiting.',
+   inc:['Friday to Sunday, 2 nights at the castle','Food all weekend','Over 100 board games','Role-play with game masters','LARP, costumes welcome','Fencing and historical archery','Also as a gift voucher'],
+   p:[['Whole weekend incl. food and rooms','CZK 4,000 per person']],
+   n:'The game is played in Czech.'},
+  retreat:{"t": "9–11 April 2027", "h": "Unplug: a spring cleanse at the castle", "i": "Three days of silence deep in the forests of the Ore Mountains. The castle has no phone signal or internet, so unplugging happens on its own. Clear your head, leave stress behind and finally switch off. “The way to yourself doesn't lead through a screen. It leads through the forest, the silence and the light of the fire.”", "inc": ["Friday to Sunday, 2 nights in the castle rooms", "Morning meditation", "Ice-cold plunge pool", "Scream therapy", "Fri dinner, Sat breakfast and lunch, Sun breakfast", "We cook Saturday dinner together over the fire", "Creative workshop: make something with your own hands", "Evening circle by the fire and singing", "Burning notes with everything you want to let go of", "Stars from the tower through a telescope, free of light pollution", "Silence, forest and time for yourself"], "p": [["Whole weekend with accommodation and meals", "price and discount by e-mail"]], "n": "For women and men. Places are limited. The programme is in Czech."},
+  paranoia:{t:'26–28 Feb 2027',h:'Paranoia – Bloody Wedding 2.0',i:'A wedding at Hauenstein castle sometime in the 19th century. A feast, candles, wine and dancing till dawn. One guest won\'t live to see sunrise – and the killer sits at the table with you. My own game, played nowhere else.',
+   inc:['Friday evening to Sunday noon, 2 nights at the castle','Live actors: characters, witnesses and suspects','Your role and secret sent in advance','Investigation in the cellar, chapel and forest','Friday wedding feast and all-inclusive food','The truth is revealed on Sunday','Come with friends or alone, also as team building'],
+   p:[['Whole weekend all inclusive','CZK 6,000 per person']],
+   n:'Limited places. The game is played in Czech. Also as a gift voucher.'},
+  komnaty:{t:'Accommodation',h:'Chambers and halls',i:'You sleep right in the castle, in shared chambers for groups. Each group has its chamber to itself; we never add strangers.',
+   inc:['Chambers for 5 to 15 people','Renovated chambers with their own bathroom','Stove-heated chambers for real castle atmosphere','70 beds in winter, up to 90 in summer','Trophy hall, banquet hall, vaulted hall and cellar','New kitchen and our own cook','Barbecue on the castle “locomotive”, camping in summer'],
+   p:[['Accommodation','from CZK 420 pp / night'],['Full board','on request']],
+   n:'Send me your dates and group size and I\'ll prepare an offer.'},
+  firmy:{t:'For companies',h:'Company events and team building',i:'Christmas parties and team building people remember. The whole castle just for you, with rooms, food and programme.',
+   inc:['Traitors of Hauenstein','Paranoia – a murder game for teams','Republic of Hauenstein','Knights, archery, fire show','Buffet or full board, rooms for 70–90 people'],p:[['Price','depends on scope, on request']],n:'Write me your date and group size.'},
+  pobyt:{t:'Digital detox',h:'Stays and retreats with no signal',i:'A castle with no phone signal. Ideal for retreats, yoga, meditation, women\'s circles or friends who want to truly switch off.',
+   inc:['Rooms in castle chambers','Full board or your own kitchen','Halls for practice and meetings','Forest, arboretum, silence and fire'],p:[['Price','on request']],n:'I\'m happy to help with the programme.'},
+  deti:{t:'For families',h:'Children\'s days and festivals',i:'A castle full of kids, laughter and costumes. I organise children\'s days, St Nicholas, witches\' night and company family days.',
+   inc:['Stations with tasks and fairy-tale creatures','St Nicholas, a devil and an angel','Craft workshops and games','Company children\'s days made to measure'],p:[['Price','on request']],n:'Tell me what you\'re planning.'}
+ }
+},
+pl:{
+ more:'Co obejmuje',ask:'Zapytaj',book:'Zarezerwuj',close:'Zamknij',incl:'Co obejmuje',price:'Cena',photos:'Zdjęcia',
+ what:[
+  ['svatby','Wesela na zamku','Weźcie ślub tam, gdzie pary pobierały się już przed wiekami, i dajcie zamkowi z XIII wieku nowe życie. Ślub pod wieżą, uczta w piwnicy przy świecach.'],
+  ['pobyt','Pobyty i retreaty bez zasięgu','Weekendy, podczas których znów słychać własne myśli. Dla grup, jogi, medytacji, kręgów kobiet i przyjaciół.'],
+  ['firmy','Imprezy firmowe i team building','Imprezy świąteczne i team building z grami psychologicznymi: Zdrajcy, Paranoja albo Republika Hauenštejn.'],
+  ['paranoia','Gry i LARP','Paranoja, moja własna gra kryminalna, oraz weekendy „Kości i miecze” z planszówkami, RPG i szermierką.'],
+  ['deti','Dni dziecka i festyny','Mikołaj z aniołem i diabłem, noc czarownic, dni dziecka ze stanowiskami.'],
+  ['silvestr','Sylwester na zamku','Dwie noce, program, bufet, pokaz ognia i fajerwerki nad Rudawami.']
+ ],
+ offers:[
+  ['silvestr','Last minute','Sylwester na zamku','Wolny jest ogrzewany pokój dla 12 osób i pokoje z piecem dla kolejnych 15. Z programem lub bez.','Teraz ze zniżką – cenę chętnie wyślę e-mailem'],
+  ["noc", "Prezent świąteczny dla dwojga", "Noc na wieży", "Romantyczne obserwowanie gwiazd z zamkowej wieży, z dala od świateł miast. Idealny prezent dla par.", "3 500 CZK za przeżycie dla 2 osób"],
+  ['kostky','29–31.01.2027','Kości i miecze','Weekend gier na zamku: planszówki, RPG, LARP i historyczne łucznictwo.','4 000 CZK / osoba'],
+  ['paranoia','26–28.02.2027','Paranoja – Krwawe wesele 2.0','Weekendowa gra kryminalna na żywo. Jeden z gości nie doczeka świtu – a morderca siedzi z wami przy stole.','6 000 CZK / osoba'],
+  ["retreat", "9–11.04.2027 · Nowość", "Odłącz się: wiosenne oczyszczenie na zamku", "Trzy dni ciszy w sercu lasów Rudaw. Bez zasięgu: poranna medytacja, morsowanie, terapia krzykiem, ognisko, krąg, warsztaty i gwiazdy z wieży. Dla kobiet i mężczyzn.", "Cenę i rabat chętnie wyślę e-mailem"],
+  ['svatby','Terminy 2027','Wesela na zamku','Ślub pod wieżą, uczta w piwnicy, noclegi dla gości. Dekoracje, koordynacja, nagłośnienie, słodki bar i fotograf.','Wszystko na zapytanie – dostosujemy się do budżetu'],
+  ['poukaz','Kiedykolwiek · także jako prezent','Weekend lub 3 dni na zamku','2 noce z pełnym wyżywieniem i lokalnymi specjałami. Przyjedź sam lub podaruj jako bon.','3 000 CZK / os. (w tygodniu) · 3 500 CZK (weekend)']
+ ],
+ past:[
+  ['Jarmark mikołajkowy 2026','Mikołaj, diabły i anioły, jarmark i paczki dla ponad stu dzieci.'],
+  ['Paranoja – Krwawe wesele','Moja własna gra kryminalna z aktorami, ucztą i śledztwem w piwnicy.'],
+  ['Wesela na zamku','Śluby pod wieżą i w ogrodzie. Każde wesele było wielkim sukcesem.'],
+  ['Rycerze i LARP','Walki w zbrojach, historyczne łucznictwo i gry na żywo na dziedzińcu.'],
+  ['Festyn Hauenštejn','Teatr, kuglarze, ścieżka odwagi, warsztaty i muzyka do późna w nocy.'],
+  ['Uczty w piwnicy','Długie stoły pod gotyckim sklepieniem, świece i jedzenie od naszego kucharza.']
+ ],
+ types:[['svatba','Wesele'],['mimo','Usługi poza zamkiem (nagłośnienie, dekoracje, wypożyczalnia, gry)'],['pobyt','Pobyt / retreat bez zasięgu'],['firma','Impreza firmowa / team building'],['silvestr','Sylwester na zamku'],['poukaz','Bon prezentowy'],['kostky','Kości i miecze'],['paranoia','Paranoja – Krwawe wesele 2.0'],['dobrovolnik','Chcę dołączyć do wolontariuszy'],['jine','Coś innego']],
+ msg:['Zapytanie ze strony odpojse.cz','Imię','Kontakt','Wydarzenie','Termin i liczba osób','Skopiowano'],
+ D:{
+  svatby:{t:'Wesela',h:'Wesele na zamku z XIII wieku',i:'Na tym zamku z XIII wieku przez stulecia odbyło się wiele pięknych ślubów. Każda para, która mówi tu dziś „tak”, kontynuuje tę tradycję i daje zamkowi nowe życie. Małe i duże wesela na miarę. Ślub pod wieżą, w arboretum lub na dziedzińcu, uczta w sali lub w piwnicy przy świecach i noclegi dla was i gości w zamku. Wesela organizuję razem z mężem Vládíkiem i każde dotąd było wielkim sukcesem. Przyjmujemy już terminy na 2027.',
+   inc:['Cały zamek tylko dla was na weekend','Miejsca na ślub: pod wieżą, na dziedzińcu, w arboretum, w ogrodzie','Uczta w sali biesiadnej, sali trofeów lub piwnicy','Noclegi do 90 gości','Dekoracje, stół weselny i brama na miarę','Koordynacja całego dnia, nagłośnienie i prowadzenie','Fotokąciki, kącik dla dzieci i opieka nad dziećmi','Słodki bar, rycerze ze szpalerem z mieczy, pokaz ognia','Kwiaty na miarę i fotograf także z dronem'],
+   p:[['Wszystkie usługi','na zapytanie'],['Cena','do uzgodnienia'],['Wasz budżet','chętnie się dostosujemy']],
+   n:'Zajmuję się głównie usługami dodatkowymi: dekoracjami, stołami weselnymi, koordynacją, nagłośnieniem, fotokącikami, kącikiem dla dzieci i słodkim barem. Zapewnimy też kwiaty na miarę i fotografa. Napisz, a przygotuję ofertę według waszego budżetu.'},
+  silvestr:{t:'31.12.2026 – 2.01.2027',h:'Sylwester na zamku',i:'Pożegnajcie stary rok z przyjaciółmi na prawdziwym zamku w środku lasu. Last minute: ogrzewany pokój dla 12 osób i pokoje z piecem dla kolejnych 15.',
+   inc:['2 noce w zamku','Gra „Zdrajcy zamku Hauenštejn”','Bufet sylwestrowy, brunche i ciepła kolacja','Fajerwerki i pokaz ognia','Muzyka, łucznictwo i LARP','Bez programu: tylko nocleg, świętujecie po swojemu','Mamy piwo z beczki, miód pitny i nalewki. Własne napoje są mile widziane.'],
+   p:[['Z programem lub bez','teraz ze zniżką'],['Cena','chętnie wyślę e-mailem']],
+   n:'Miejsce dostaje ten, kto pierwszy zapłaci. Kostiumy mile widziane!'},
+  noc:{"t": "Prezent świąteczny dla dwojga", "h": "Noc na wieży", "i": "Wyjątkowy świąteczny prezent dla zakochanych. Wejdziecie na zamkową wieżę, gdzie nie przeszkadzają światła miast, i całe nocne niebo będzie tylko dla was. Profesjonalny teleskop, krótkie wprowadzenie i opowieść o tym, co i gdzie można zobaczyć na niebie. Do tego kosz z miodem pitnym i smakołykami oraz materace z kocami, żebyście mogli zasnąć pod gwiazdami.", "inc": ["Noc na zamkowej wieży tylko dla was dwojga", "Profesjonalny teleskop", "Wprowadzenie i opowieść o gwiazdach: co, gdzie i kiedy zobaczycie", "Kosz z miodem pitnym i smakołykami na wieczór", "Materace i koce na noc pod gwiazdami", "Bon imienny wyślę e-mailem, gotowy do druku"], "p": [["Przeżycie dla 2 osób", "3 500 CZK"]], "n": "Termin ustalimy w zależności od pogody, żeby niebo było bezchmurne."},
+  poukaz:{t:'Bon prezentowy',h:'Podaruj 3 dni na zamku',i:'Nie zdążyłeś kupić prezentu? Podaruj kilka dni na średniowiecznym zamku w środku lasu, gdzie telefon nie łapie zasięgu. Termin wybiera obdarowany, w tygodniu lub w weekend.',
+   inc:['2 noce i 3 dni na zamku','Pełne wyżywienie: śniadanie, obiad z zupą i kolacja','Lokalne specjały od naszego kucharza','Wstęp do całego zamku, arboretum i kaplicy','Bon z imieniem wyślę e-mailem, gotowy do druku'],
+   p:[['W tygodniu','3 000 CZK / osoba'],['Weekend','3 500 CZK / osoba']],
+   n:'Nocleg we wspólnych komnatach zamkowych. Termin ustalamy według dostępności.'},
+  kostky:{t:'29–31.01.2027',h:'Kości i miecze',i:'Weekend gier na średniowiecznym zamku z ludźmi, którzy grają tak jak ty. Przywieź ulubioną grę, ponad 100 kolejnych czeka.',
+   inc:['Piątek–niedziela, 2 noce na zamku','Jedzenie przez cały weekend','Ponad 100 gier planszowych','RPG z mistrzami gry','LARP, kostiumy mile widziane','Szermierka i historyczne łucznictwo','Także jako bon prezentowy'],
+   p:[['Cały weekend z jedzeniem i noclegiem','4 000 CZK / osoba']],
+   n:'Gra toczy się po czesku.'},
+  retreat:{"t": "9–11 kwietnia 2027", "h": "Odłącz się: wiosenne oczyszczenie na zamku", "i": "Trzy dni ciszy w sercu lasów Rudaw. Na zamku nie ma zasięgu ani internetu, więc odłączysz się sam. Oczyść głowę, zostaw stres i wreszcie odpocznij. „Droga do siebie nie prowadzi przez ekran. Prowadzi przez las, ciszę i światło ognia.”", "inc": ["Od piątku do niedzieli, 2 noce w zamkowych komnatach", "Poranna medytacja", "Morsowanie w lodowatym basenie", "Terapia krzykiem", "Kolacja w piątek, śniadanie i obiad w sobotę, śniadanie w niedzielę", "Sobotnią kolację gotujemy razem na ogniu", "Warsztaty twórcze: zrobisz coś własnymi rękami", "Wieczorny krąg przy ognisku i śpiew", "Palenie karteczek z tym, czego chcesz się pozbyć", "Gwiazdy z wieży przez teleskop, bez zanieczyszczenia światłem", "Cisza, las i czas dla siebie"], "p": [["Cały weekend z noclegiem i wyżywieniem", "cenę i rabat chętnie wyślę e-mailem"]], "n": "Dla kobiet i mężczyzn. Liczba miejsc ograniczona. Program w języku czeskim."},
+  paranoia:{t:'26–28.02.2027',h:'Paranoja – Krwawe wesele 2.0',i:'Wesele na zamku Hauenštejn gdzieś w XIX wieku. Uczta, świece, wino i tańce do rana. Jeden z gości nie doczeka świtu – a morderca siedzi z wami przy stole. Moja własna gra, której nie gra się nigdzie indziej.',
+   inc:['Piątek wieczór – niedziela 12:00, 2 noce na zamku','Aktorzy na żywo: postacie, świadkowie i podejrzani','Twoja rola i sekret wcześniej e-mailem','Śledztwo w piwnicy, kaplicy i w lesie','Piątkowa uczta weselna i jedzenie all inclusive','W niedzielę prawda wychodzi na jaw','Z paczką lub samemu, także jako team building'],
+   p:[['Cały weekend all inclusive','6 000 CZK / osoba']],
+   n:'Liczba miejsc ograniczona. Gra toczy się po czesku. Także jako bon.'},
+  komnaty:{t:'Noclegi',h:'Komnaty i sale',i:'Śpicie w zamku, we wspólnych komnatach dla grup. Każda grupa ma komnatę tylko dla siebie, obcych nie dokładamy.',
+   inc:['Komnaty dla 5 do 15 osób','Odnowione komnaty z własną łazienką','Komnaty ogrzewane piecem dla prawdziwego klimatu','Zimą 70 łóżek, latem do 90','Sala trofeów, sala biesiadna, sala sklepiona i piwnica','Nowa kuchnia i własny kucharz','Grill na zamkowej „lokomotywie”, latem namioty'],
+   p:[['Nocleg','od 420 CZK / os. / noc'],['Pełne wyżywienie','na zapytanie']],
+   n:'Napisz termin i liczbę osób, przygotuję ofertę.'},
+  firmy:{t:'Dla firm',h:'Imprezy firmowe i team building',i:'Imprezy świąteczne i team building, które się pamięta. Cały zamek tylko dla was, z noclegiem, jedzeniem i programem.',
+   inc:['Zdrajcy zamku Hauenštejn','Paranoja – gra kryminalna dla zespołu','Republika Hauenštejn','Rycerze, łucznictwo, pokaz ognia','Bufet lub pełne wyżywienie, noclegi dla 70–90 osób'],p:[['Cena','zależnie od zakresu, na zapytanie']],n:'Napisz termin i liczbę osób.'},
+  pobyt:{t:'Cyfrowy detoks',h:'Pobyty i retreaty bez zasięgu',i:'Zamek bez zasięgu. Idealny na retreaty, jogę, medytację, kręgi kobiet lub przyjaciół, którzy chcą naprawdę odpocząć.',
+   inc:['Noclegi w komnatach','Pełne wyżywienie lub własna kuchnia','Sale do ćwiczeń i spotkań','Las, arboretum, cisza i ogień'],p:[['Cena','na zapytanie']],n:'Chętnie pomogę z programem.'},
+  deti:{t:'Dla rodzin',h:'Dni dziecka i festyny',i:'Zamek pełen dzieci, śmiechu i kostiumów. Organizuję dni dziecka, Mikołajki, noc czarownic i dni dziecka dla firm.',
+   inc:['Stanowiska z zadaniami i baśniowymi postaciami','Mikołaj, diabeł i anioł','Warsztaty i gry','Dni dziecka dla firm na miarę'],p:[['Cena','na zapytanie']],n:'Napisz, co planujesz.'}
+ }
+}
+};
+
+const T={
+nm1:{de:"Events",en:"Events",pl:"Wydarzenia"},
+nm2:{de:"Leistungen",en:"Services",pl:"Usługi"},
+nm3:{de:"Die Burg",en:"The castle",pl:"Zamek"},
+nm4:{de:"Galerie",en:"Gallery",pl:"Galeria"},
+nm5:{de:"Über uns",en:"About us",pl:"O nas"},
+sv0:{de:"Was wir für Sie tun",en:"What we can do for you",pl:"Co dla was zrobimy"},
+sv1:{de:"Auf der Burg",en:"At the castle",pl:"Na zamku"},
+sv2:{de:"Auch bei Ihnen",en:"At your venue",pl:"Także u was"},
+n11:{de:"Außerhalb der Burg",en:"Beyond the castle",pl:"Poza zamkiem"},
+mx0b:{de:"Auch außerhalb der Burg",en:"Beyond the castle too",pl:"Także poza zamkiem"},
+mx0:{de:"Unsere Leistungen auch außerhalb der Burg",en:"Our services beyond the castle",pl:"Usługi także poza zamkiem"},
+mx0t:{de:"Mit meinem Mann organisieren wir Ihre Hochzeit, Feier oder Firmenveranstaltung überall, nicht nur auf der Burg. Wir sorgen für Ton und Deko, verleihen Ausstattung oder bringen ein ganzes Spiel oder Event zu Ihnen.",en:"Together with my husband we take care of your wedding, party or company event anywhere, not just at the castle. We provide sound and decorations, rent out equipment, or bring a whole game or event to you.",pl:"Razem z mężem zorganizujemy wasze wesele, przyjęcie czy imprezę firmową wszędzie, nie tylko na zamku. Zapewnimy nagłośnienie i dekoracje, wypożyczymy wyposażenie albo przywieziemy do was całą grę lub event."},
+mx1:{de:"Leistungen anfragen",en:"Enquire about services",pl:"Zapytaj o usługi"},
+mx2:{de:"Schreiben Sie uns, wo und wann die Veranstaltung stattfindet. Wir finden eine Lösung.",en:"Tell us where and when your event takes place. We'll work it out.",pl:"Napiszcie, gdzie i kiedy odbędzie się impreza. Dogadamy się."},
+em1:{de:"Auf der Burg Hauenstein bin ich als Eventmanagerin tätig. Bei mir können Sie die Burg auch für Ihre eigene Veranstaltung reservieren: Feier, Firmenfeier, Teambuilding, Treffen oder was immer Sie planen.",en:"I work as the event manager at Hauenstein Castle. You can also book the castle through me for your own event: a celebration, company party, team building, reunion or anything else.",pl:"Na zamku Hauenštejn pracuję jako menedżerka wydarzeń. Przeze mnie możecie też zarezerwować zamek na własną imprezę: uroczystość, imprezę firmową, teambuilding, zjazd albo cokolwiek innego."},
+n10:{de:"2027",en:"2027",pl:"2027"},
+y0:{de:"Was wir für 2027 planen",en:"What we are planning for 2027",pl:"Co szykujemy na rok 2027"},
+y0t:{de:"Neue Spiele, beliebte Traditionen und vor allem viele Momente ohne Handy. Termine ergänzen wir laufend.",en:"New games, much-loved traditions and above all plenty of time without phones. Dates will be added as we go.",pl:"Nowe gry, ulubione tradycje i przede wszystkim mnóstwo chwil bez telefonu. Terminy będziemy stopniowo uzupełniać."},
+y1:{de:"…und vieles mehr!",en:"…and much more!",pl:"…i wiele więcej!"},
+y1c:{de:"Ich will die Termine als Erste/r erfahren",en:"Tell me the dates first",pl:"Chcę poznać terminy jako pierwszy"},
+n9:{de:"Videos",en:"Videos",pl:"Filmy"},
+x0:{de:"Schauen Sie sich die Burg an",en:"See the castle",pl:"Zobacz zamek"},
+x0t:{de:"Kurze Videos von der Burg: Winter, Nikolaus und die Geschichte einer Hochzeit auf einer Burg aus dem 13. Jahrhundert. Die Videos sind auf Tschechisch.",en:"Short videos from the castle: winter, St Nicholas and the story of a wedding at a 13th-century castle. The videos are in Czech.",pl:"Krótkie filmy z zamku: zima, Mikołaj i historia ślubu na zamku z XIII wieku. Filmy są po czesku."},
+x1:{de:"Die Burg im Winter",en:"The castle in winter",pl:"Zamek zimą"},
+x1t:{de:"Hauenstein erwacht in weißer Stille.",en:"Hauenstein woke up to white silence.",pl:"Hauenštejn obudził się w białej ciszy."},
+x2:{de:"Heiraten auf einer Burg aus dem 13. Jahrhundert",en:"Get married at a 13th-century castle",pl:"Weźcie ślub na zamku z XIII wieku"},
+x2t:{de:"Diese Burg hat 700 Jahre gewartet. Auf Ihre Geschichte.",en:"This castle has waited 700 years. For your story.",pl:"Ten zamek czekał 700 lat. Na waszą historię."},
+x3:{de:"Nikolaus auf der Burg",en:"St Nicholas at the castle",pl:"Mikołaj na zamku"},
+x3t:{de:"Danke an die Partner, die den Nikolaus zauberhaft gemacht haben.",en:"Thanks to the partners who made St Nicholas magical.",pl:"Podziękowanie dla partnerów, dzięki którym Mikołaj był magiczny."},
+x4:{de:"Hochzeit – die Geschichte eines Tages",en:"A wedding – the story of one day",pl:"Wesele – historia jednego dnia"},
+x4t:{de:"Fern der Welt, mitten in den Wäldern des Erzgebirges.",en:"Far from the world, deep in the forests of the Ore Mountains.",pl:"Daleko od świata, w środku lasów Rudaw."},
+z1:{de:"Anrufen",en:"Call",pl:"Zadzwoń"},
+z2:{de:"Anfrage senden",en:"Send enquiry",pl:"Wyślij zapytanie"},
+n8:{de:"Anfahrt",en:"Getting here",pl:"Dojazd"},
+m0:{de:"So finden Sie uns",en:"How to find us",pl:"Jak do nas dojechać"},
+mDE:{de:"DEUTSCHLAND",en:"GERMANY",pl:"NIEMCY"},
+mCZ:{de:"TSCHECHIEN",en:"CZECHIA",pl:"CZECHY"},
+mRiver:{de:"Fluss Eger",en:"Ohře river",pl:"rzeka Ohrza"},
+mHory:{de:"Erzgebirge",en:"Ore Mountains",pl:"Rudawy"},
+mPraha:{de:"→ Prag 1,5 Std.",en:"→ Prague 1.5 h",pl:"→ Praga 1,5 h"},
+m1:{de:"Horní Hrad 1, 363 01 Krásný Les, Erzgebirge, Tschechien",en:"Horní Hrad 1, 363 01 Krásný Les, Ore Mountains, Czechia",pl:"Horní Hrad 1, 363 01 Krásný Les, Rudawy, Czechy"},
+m2:{de:"Mit dem Auto ca. 1,5 Std. von Prag, 25 Min. von Karlsbad",en:"By car about 1.5 hours from Prague, 25 minutes from Karlovy Vary",pl:"Samochodem ok. 1,5 h z Pragi, 25 min z Karlowych Warów"},
+m3:{de:"Parken direkt unterhalb der Burg bei den alten Eichen",en:"Parking right below the castle by the old oaks",pl:"Parking tuż pod zamkiem przy starych dębach"},
+m4:{de:"Mit dem Zug nach Stráž nad Ohří, dann 4 km zu Fuß durch den Wald",en:"By train to Stráž nad Ohří, then a 4 km walk through the forest",pl:"Pociągiem do Stráž nad Ohří, potem 4 km pieszo przez las"},
+m5:{de:"Gleich hinter der Grenze: von Oberwiesenthal ca. 40 Minuten",en:"Just across the border: about 40 minutes from Oberwiesenthal",pl:"Tuż za granicą: ok. 40 minut z Oberwiesenthal"},
+m6:{de:"Navigation (Google Maps)",en:"Directions (Google Maps)",pl:"Nawiguj (Google Maps)"},
+m7:{de:"Auf Mapy.cz öffnen",en:"Open in Mapy.cz",pl:"Otwórz w Mapy.cz"},
+w0:{de:"Burgbesitzer Pavel Palacký und seine Familie",en:"Castle owner Pavel Palacký and his family",pl:"Właściciel zamku Pavel Palacký i jego rodzina"},
+w0a:{de:"Die Burg gehört Pavel Palacký, einem Nachfahren des Historikers František Palacký. Im Jahr 2000 kaufte er die verfallende Ruine und rettet sie seitdem mit seiner Familie und Hunderten Freiwilligen Stein für Stein.",en:"The castle belongs to Pavel Palacký, a descendant of the historian František Palacký. In 2000 he bought the crumbling ruin and has been saving it stone by stone ever since, with his family and hundreds of volunteers.",pl:"Zamek należy do Pavla Palackiego, potomka historyka Františka Palackiego. W 2000 roku kupił niszczejącą ruinę i od tego czasu ratuje ją kamień po kamieniu z rodziną i setkami wolontariuszy."},
+w0b:{de:"Mit Pavel und seiner ganzen Familie verbindet uns ein sehr gutes Verhältnis, und ich arbeite wirklich gern für die Burg. Danke für das Vertrauen und dafür, dass ich hier gestalten darf.",en:"We have a really good relationship with Pavel and his whole family, and I genuinely love working for the castle. Thank you for your trust and for letting me create here.",pl:"Z Pavlem i całą jego rodziną mamy bardzo dobre relacje, a dla zamku pracuję naprawdę z radością. Dziękuję za zaufanie i za to, że mogę tu tworzyć."},
+w9:{de:"Danke an alle",en:"Thank you, everyone",pl:"Dziękuję wszystkim"},
+w9a:{de:"Ein großes Dankeschön an alle, die die ganze Zeit mit mir zusammenarbeiten: Freiwillige, Köche, Schauspieler, Fechter, Fotografen, Partner, Sponsoren und alle Gäste, die zu uns kommen und den guten Ruf der Burg weitertragen. Ohne euch ginge es nicht.",en:"A big thank you to everyone who has worked with me all this time: volunteers, cooks, actors, fencers, photographers, partners, sponsors and all the guests who come and spread the word about the castle. It wouldn't be possible without you.",pl:"Wielkie dzięki dla wszystkich, którzy przez cały ten czas ze mną współpracują: wolontariuszy, kucharzy, aktorów, szermierzy, fotografów, partnerów, sponsorów i wszystkich gości, którzy przyjeżdżają i niosą dobre imię zamku dalej. Bez was by się nie udało."},
+w8:{de:"Dies ist meine Seite „Odpoj se“ und ersetzt nicht die offizielle Website der Burg. Alle Informationen zur Burg, zu Öffnungszeiten und Führungen finden Sie auf www.hornihrad.cz.",en:"This is my “Odpoj se” site and does not replace the official website of Horní hrad. For castle information, opening hours and tours, see www.hornihrad.cz.",pl:"To moja strona „Odpoj se” i nie zastępuje oficjalnej strony zamku. Wszystkie informacje o zamku, godzinach otwarcia i zwiedzaniu znajdziesz na www.hornihrad.cz."},
+w7:{de:"Inoffizielle Seite. Offizielle Website der Burg: www.hornihrad.cz",en:"Unofficial site. Official castle website: www.hornihrad.cz",pl:"Strona nieoficjalna. Oficjalna strona zamku: www.hornihrad.cz"},
+n7:{de:"Unser Team",en:"Our crew",pl:"Ekipa"},
+s0:{de:"Ein Ort, an dem Sie endlich abschalten",en:"A place where you finally unplug",pl:"Miejsce, gdzie wreszcie się odłączysz"},
+s0t:{de:"Der Weg schlängelt sich durch den tiefen Wald, und wenn Sie durch das Tor fahren, verliert das Handy den letzten Balken Empfang. Genau hier beginnt es. Keine Benachrichtigungen, keine Meetings, kein endloses Scrollen. Nur Steinmauern aus dem 13. Jahrhundert, das Rauschen des Waldes, knisterndes Feuer und Menschen, mit denen Sie wieder wirklich reden. Legen Sie das Handy in die Schublade und gönnen Sie sich ein Wochenende nur für sich, Ihre Liebsten und die Natur.",en:"The road winds through deep forest, and as you drive through the gate your phone loses its last bar of signal. That's exactly where it begins. No notifications, no meetings, no endless scrolling. Just stone walls from the 13th century, the rustle of the forest, a crackling fire and people you actually talk to again. Put your phone in a drawer and give yourself a weekend that belongs only to you, your loved ones and nature.",pl:"Droga wije się przez gęsty las, a gdy przejeżdżasz przez bramę, telefon traci ostatnią kreskę zasięgu. Właśnie tu wszystko się zaczyna. Żadnych powiadomień, narad ani niekończącego się przewijania. Tylko kamienne mury pamiętające XIII wiek, szum lasu, trzask ognia i ludzie, z którymi znów naprawdę rozmawiasz. Schowaj telefon do szuflady i podaruj sobie weekend tylko dla siebie, bliskich i natury."},
+s1:{de:"Ankommen",en:"Arrive",pl:"Przyjedź"},
+s1t:{de:"Eine Burg mitten im Erzgebirge, gleich hinter der deutschen Grenze.",en:"A castle in the heart of the Ore Mountains, just across the German border.",pl:"Zamek w sercu Rudaw, tuż przy granicy z Niemcami."},
+s2:{de:"Abschalten",en:"Unplug",pl:"Odłącz się"},
+s2t:{de:"Der Empfang endet am Tor. Ihren Tag bestimmen Sonne, Feuer und gutes Essen, nicht das Handy.",en:"The signal ends at the gate. Your day is run by the sun, the fire and good food, not your phone.",pl:"Zasięg kończy się przy bramie. Twoim dniem rządzi słońce, ogień i dobre jedzenie, nie telefon."},
+s3:{de:"Erleben",en:"Experience",pl:"Przeżyj"},
+s3t:{de:"Festmahle bei Kerzenlicht, Spiele, Fechten, Spaziergänge im Arboretum und Nächte unter den Sternen.",en:"Candlelit feasts, games, fencing, walks in the arboretum and nights under the stars.",pl:"Uczty przy świecach, gry, szermierka, spacery po arboretum i noce pod gwiazdami."},
+v0:{de:"Unser Team von Freiwilligen",en:"Our crew of volunteers",pl:"Nasza ekipa wolontariuszy"},
+v0t:{de:"Nichts davon gäbe es ohne die Menschen, die in ihrer Freizeit herkommen. Sie spielen Teufel, Ritter, Könige und Gespenster, arbeiten mit Kindern, kochen, dekorieren und bauen. Sie kommen, um vom Job abzuschalten, zu spielen und etwas Sinnvolles zu tun. Und genau sie schaffen hier diese einzigartige Atmosphäre.",en:"None of this would exist without the people who come here in their free time. They play devils, knights, kings and ghosts, work with children, cook, decorate and build. They come to switch off from work, to play and to do something meaningful. And they are the ones who create the unique atmosphere here.",pl:"Nic z tego by nie istniało bez ludzi, którzy przyjeżdżają tu w wolnym czasie. Grają diabły, rycerzy, królów i duchy, pracują z dziećmi, gotują, dekorują i budują. Przyjeżdżają odpocząć od pracy, pobawić się i zrobić coś sensownego. I to właśnie oni tworzą tu tę wyjątkową atmosferę."},
+v1:{de:"Ein riesiges Dankeschön für eure unglaubliche Arbeit für die Burg!",en:"A huge thank you for the incredible work you do for the castle!",pl:"Ogromne dzięki za niesamowitą pracę, którą wykonujecie dla zamku!"},
+v2:{de:"Mach mit",en:"Join us",pl:"Dołącz do nas"},
+v2t:{de:"Möchtest du Teil des Teams werden, das diesen Ort noch zauberhafter macht? Wir freuen uns sehr. Schreib mir, und wir überlegen gemeinsam, wobei du helfen möchtest.",en:"Want to join the crew that makes this place even more magical? We'd love to have you. Write to me and we'll work out how you'd like to help.",pl:"Chcesz dołączyć do ekipy, która czyni to miejsce jeszcze bardziej magicznym? Bardzo się ucieszymy. Napisz do mnie, a wymyślimy, w czym chciałbyś lub chciałabyś pomóc."},
+v2c:{de:"Ich mache mit",en:"I want to join",pl:"Chcę dołączyć"},
+n1:{de:"Angebot",en:"What I do",pl:"Co organizuję"},
+n2:{de:"Aktuell",en:"Upcoming",pl:"Aktualnie"},
+n3:{de:"Zimmer",en:"Rooms",pl:"Komnaty"},
+n6:{de:"Rückblick",en:"Past events",pl:"Było"},
+n4:{de:"Über mich",en:"About me",pl:"O mnie"},
+n5:{de:"Kontakt",en:"Contact",pl:"Kontakt"},
+sig:{de:"0 Empfang",en:"0 signal",pl:"0 zasięgu"},
+alt1:{de:"Burg Hauenstein aus der Drohne, mitten im Wald",en:"Hauenstein castle from a drone, surrounded by forest",pl:"Zamek Hauenštejn z drona, wśród lasów"},
+h0:{de:"Digital Detox im Erzgebirge",en:"Digital detox in the Ore Mountains",pl:"Cyfrowy detoks w Rudawach"},
+h1:{de:"Handy aus. Erlebnis an.",en:"Phone off. Life on.",pl:"Wyłącz telefon. Włącz przygodę."},
+h2:{de:"Eine Burg aus dem 13. Jahrhundert mitten im Wald, wo das Handy praktisch keinen Empfang hat. Hier organisiere ich Hochzeiten, Aufenthalte, Firmenevents und Spiele, an die man sich jahrelang erinnert.",en:"A 13th-century castle deep in the forest where your phone gets practically no signal. Here I organise weddings, stays, company events and games people remember for years.",pl:"Zamek z XIII wieku w środku lasu, gdzie telefon praktycznie nie łapie zasięgu. Organizuję tu wesela, pobyty, imprezy firmowe i gry, które pamięta się latami."},
+h3:{de:"Event anfragen",en:"Ask about an event",pl:"Zapytaj o wydarzenie"},
+h4:{de:"Aktuelle Events",en:"Upcoming events",pl:"Aktualne wydarzenia"},
+w1:{de:"Kein Empfang",en:"No signal",pl:"Bez zasięgu"},
+w1t:{de:"Keine Benachrichtigungen, keine E-Mails. Nur Wald, Stille, Feuer und Menschen am Tisch.",en:"No notifications, no e-mails. Just forest, silence, fire and people around the table.",pl:"Żadnych powiadomień, żadnych e-maili. Tylko las, cisza, ogień i ludzie przy stole."},
+w2:{de:"Eine Burg mit Geschichte",en:"A castle with a story",pl:"Zamek z historią"},
+w2t:{de:"Freiwillige restaurieren die Burg. Der Erlös der Events fließt in ihre Rettung.",en:"Volunteers are restoring the castle. Event income goes back into saving it.",pl:"Zamek odnawiają wolontariusze. Dochód z wydarzeń wraca na jego ratowanie."},
+w3:{de:"Wir sprechen Deutsch",en:"We speak English and German",pl:"Mówimy po czesku i niemiecku"},
+w3t:{de:"Nur einen Katzensprung hinter der Grenze. Wir sprechen Deutsch, Tschechisch und Englisch.",en:"Just across the German border. We speak English, German and Czech.",pl:"Tuż przy granicy z Niemcami. Porozumiemy się po czesku, niemiecku i angielsku."},
+a0:{de:"Was ich organisiere",en:"What I organise",pl:"Co organizuję"},
+a0t:{de:"Sagen Sie mir, was Sie sich vorstellen, und ich kümmere mich um den Rest: Programm, Essen, Unterkunft und Dekoration.",en:"Tell me what you have in mind and I'll take care of the rest: programme, food, accommodation and decoration.",pl:"Powiedz mi, co sobie wyobrażasz, a ja zajmę się resztą: programem, jedzeniem, noclegiem i dekoracją."},
+o0:{de:"Aktuelle Events",en:"Upcoming events",pl:"Aktualne wydarzenia"},
+o0t:{de:"Klicken Sie auf „Was ist dabei“ und erfahren Sie alles: Programm, Essen, Unterkunft und Preis.",en:"Click “What's included” to see everything: programme, food, accommodation and price.",pl:"Kliknij „Co obejmuje”, aby zobaczyć wszystko: program, jedzenie, nocleg i cenę."},
+g1:{de:"Schenken Sie ein Erlebnis statt eines Dings",en:"Give an experience, not a thing",pl:"Podaruj przeżycie zamiast rzeczy"},
+g1t:{de:"Für jedes Event und jeden Aufenthalt stelle ich einen Gutschein mit dem Namen des Beschenkten aus. Ich schicke ihn bis zum nächsten Tag per E-Mail, fertig zum Ausdrucken.",en:"For every event and stay I'll issue a gift voucher with the recipient's name, sent by e-mail by the next day, ready to print.",pl:"Na każde wydarzenie i pobyt wystawię bon z imieniem obdarowanego. Wyślę go e-mailem do następnego dnia, gotowy do druku."},
+g1c:{de:"Gutschein bestellen",en:"Order a voucher",pl:"Zamów bon"},
+k0:{de:"Burgzimmer und Säle",en:"Chambers and halls",pl:"Komnaty i sale"},
+k0t:{de:"Sie schlafen direkt auf der Burg, in Zimmern für Gruppen. Gefeiert wird im Trophäensaal oder im Keller unter dem gotischen Gewölbe bei Kerzenlicht.",en:"You sleep right in the castle, in chambers for groups. Feasts happen in the trophy hall or the cellar under the Gothic vault by candlelight.",pl:"Śpicie w zamku, w komnatach dla grup. Biesiadujecie w sali trofeów lub w piwnicy pod gotyckim sklepieniem przy świecach."},
+k1:{de:"Zimmer ansehen",en:"See the rooms",pl:"Zobacz komnaty"},
+f1:{de:"Jahrhundert",en:"century",pl:"wiek"},
+f2:{de:"Betten (Winter 70, Sommer bis 90)",en:"beds (70 in winter, up to 90 in summer)",pl:"łóżek (zimą 70, latem do 90)"},
+f3:{de:"Gäste bei Open-Air-Events",en:"guests at outdoor events",pl:"gości na imprezach plenerowych"},
+f4:{de:"Empfang",en:"signal",pl:"zasięgu"},
+r1:{de:"Zimmer für 5 bis 15 Personen, jede Gruppe für sich",en:"Chambers for 5 to 15 people, each group on its own",pl:"Komnaty dla 5 do 15 osób, każda grupa osobno"},
+r2:{de:"Manche Zimmer mit eigenem Bad, andere mit Ofenheizung",en:"Some chambers with their own bathroom, others heated by stoves",pl:"Część komnat z łazienką, inne ogrzewane piecem"},
+r3:{de:"Trophäensaal, Speisesaal, Gewölbesaal und Keller für Festmahle",en:"Trophy hall, banquet hall, vaulted hall and cellar for feasts",pl:"Sala trofeów, biesiadna, sklepiona i piwnica na uczty"},
+r4:{de:"Neue Küche und eigener Koch",en:"New kitchen and our own cook",pl:"Nowa kuchnia i własny kucharz"},
+r5:{de:"Burghof, Mauern, Arboretum und Kapelle, im Sommer Zelten",en:"Courtyard, walls, arboretum and chapel, camping in summer",pl:"Dziedziniec, mury, arboretum i kaplica, latem namioty"},
+p0:{de:"Events, die ich auf der Burg organisiert habe",en:"Events I have organised at the castle",pl:"Wydarzenia, które zorganizowałam na zamku"},
+p0t:{de:"Hochzeiten, Spiele, Märkte und Festivals. Die Burg lebt das ganze Jahr, und jedes Event hilft bei ihrer Restaurierung.",en:"Weddings, games, markets and festivals. The castle is alive all year, and every event helps restore it.",pl:"Wesela, gry, jarmarki i festiwale. Zamek żyje cały rok, a każde wydarzenie pomaga w jego odnowie."},
+j0:{de:"Wer ich bin und was mich mit der Burg verbindet",en:"Who I am and what ties me to the castle",pl:"Kim jestem i co łączy mnie z zamkiem"},
+j1:{de:"„Kleine Events kann ich nicht. Nur solche, an die man sich erinnert.“",en:"“I don't do small events. Only the ones people remember.”",pl:"„Nie umiem małych imprez. Tylko takie, które się pamięta.”"},
+j2:{de:"Ich bin Šárka Stolariková Hošmanová. Auf die Burg Hauenstein komme ich seit über zwanzig Jahren. Zuerst als Freiwillige, die bei den Reparaturen half, heute als die, die hier Events erfindet und leitet.",en:"I'm Šárka Stolariková Hošmanová. I've been coming to Hauenstein Castle for over twenty years. First as a volunteer helping with repairs, today as the one who dreams up and runs its events.",pl:"Jestem Šárka Stolariková Hošmanová. Przyjeżdżam na zamek Hauenštejn od ponad dwudziestu lat. Najpierw jako wolontariuszka pomagająca przy remontach, dziś jako ta, która wymyśla i prowadzi tu wydarzenia."},
+j3:{de:"Zum ersten Mal kam ich vor über zwanzig Jahren mit den Pionieren auf die Burg. Damals war sie eine Ruine, und wir haben sie Stein für Stein repariert: Steine vom Teich heraufgeschleppt, Mauern gebaut und gegraben. Wir schliefen auf Matratzen auf Beton, wo es noch nicht einmal ein Dach gab, badeten in einer Wanne im Burggarten und gingen zur Toilette in den Wald oder aufs Dixi-Klo. Heute ist die Burg ein schöner, moderner Ort mit Toiletten mit Spülung und modernen Zimmern. Über die Jahre ist sie mein zweites Zuhause geworden. Ich lebe zwar in Prag, aber jede freie Minute verbringe ich hier und denke mir Events aus, weil ich Kinder und viele Menschen um mich liebe. Das mache ich mit meinem wunderbaren Mann und einem tollen Team.",en:"I first came to the castle more than twenty years ago with the Pioneers. Back then it was a ruin, and we repaired it stone by stone: hauling stones up from the pond, building walls and digging. We slept on mattresses on concrete where there wasn't even a roof yet, bathed in a tub in the castle garden and went to the toilet in the woods or in portable loos. Today the castle is a beautiful, modern place with flushing toilets and modern rooms. Over the years it has become my second home. I live in Prague, but I spend every free moment here dreaming up events, because I love children and crowds of people. I do it with my wonderful husband and a crew of great people.",pl:"Pierwszy raz przyjechałam na zamek ponad dwadzieścia lat temu z harcerzami. Był wtedy ruiną, a my odbudowywaliśmy go kamień po kamieniu: nosiliśmy kamienie znad stawu, stawialiśmy murki i kopaliśmy. Spaliśmy na materacach na betonie tam, gdzie nie było nawet dachu, kąpaliśmy się w wannie w zamkowym ogrodzie, a do toalety chodziliśmy do lasu albo do toi toi. Dziś zamek jest pięknym, nowoczesnym miejscem ze spłukiwanymi toaletami i nowoczesnymi pokojami. Przez te lata stał się moim drugim domem. Mieszkam w Pradze, ale każdą wolną chwilę spędzam tutaj i wymyślam wydarzenia, bo kocham dzieci i tłumy ludzi. Robię to z moim wspaniałym mężem i ekipą świetnych ludzi."},
+j4:{de:"Ich habe die Hotelfachschule in Marienbad und HR studiert und arbeite fast mein ganzes Leben in der Gastronomie. Ich spreche Deutsch, Englisch und Tschechisch. Ich bin Löwin: mutig, gesprächig, ein bisschen verrückt, und ich liebe den Moment, in dem den Gästen der Mund offen steht.",en:"I studied at the hotel school in Mariánské Lázně and trained in HR, and I have worked in hospitality almost all my life. I speak English, German and Czech. I'm a Leo: bold, talkative, a little crazy, and I love the moment the guests' jaws drop.",pl:"Ukończyłam szkołę hotelarską w Mariańskich Łaźniach i HR, a w gastronomii pracuję prawie całe życie. Mówię po czesku, niemiecku i angielsku. Jestem lwicą: przebojowa, gadatliwa, trochę szalona, i kocham chwilę, gdy gościom opada szczęka."},
+t1:{de:"20+ Jahre",en:"20+ years",pl:"20+ lat"},
+t1t:{de:"auf der Burg als Freiwillige",en:"at the castle as a volunteer",pl:"na zamku jako wolontariuszka"},
+t2:{de:"Ganzjährig",en:"All year",pl:"Cały rok"},
+t2t:{de:"Hochzeiten, Spiele, Märkte, Kinderfeste und Festivals",en:"weddings, games, markets, children's days and festivals",pl:"wesela, gry, jarmarki, dni dziecka i festiwale"},
+t3:{de:"Odpoj se",en:"Odpoj se",pl:"Odpoj se"},
+t3t:{de:"(Schalt ab) – meine Marke für Erlebnisse ohne Handy. Die Burg ist der erste Ort, an dem ich sie veranstalte",en:"(Unplug) – my brand for phone-free experiences. The castle is the first place I host them",pl:"(Odłącz się) – moja marka przeżyć bez telefonu. Zamek to pierwsze miejsce, gdzie je organizuję"},
+q0:{de:"Schreiben Sie mir",en:"Write to me",pl:"Napisz do mnie"},
+q0t:{de:"Beschreiben Sie, was Sie planen. Ich antworte innerhalb von 24 Stunden mit einem Angebot nach Maß.",en:"Tell me what you're planning. I'll reply within 24 hours with a tailored offer.",pl:"Opisz, co planujesz. Odpowiem w ciągu 24 godzin z ofertą na miarę."},
+q1:{de:"Name",en:"Name",pl:"Imię"},
+q2:{de:"E-Mail oder Telefon",en:"E-mail or phone",pl:"E-mail lub telefon"},
+q3:{de:"Was planen Sie",en:"What are you planning",pl:"Co planujesz"},
+q4:{de:"Termin und Personenzahl",en:"Date and number of people",pl:"Termin i liczba osób"},
+q5:{de:"Ihre Vorstellung",en:"Your idea",pl:"Twój pomysł"},
+q6:{de:"Anfrage vorbereiten",en:"Prepare my enquiry",pl:"Przygotuj zapytanie"},
+q7:{de:"Fertig. Kopieren Sie den Text und senden Sie ihn an hrad.hauenstejn@gmail.com, oder klicken Sie auf E-Mail öffnen.",en:"Done. Copy the text and send it to hrad.hauenstejn@gmail.com, or click Open e-mail.",pl:"Gotowe. Skopiuj tekst i wyślij na hrad.hauenstejn@gmail.com albo kliknij Otwórz e-mail."},
+q8:{de:"Text kopieren",en:"Copy text",pl:"Kopiuj tekst"},
+q9:{de:"E-Mail öffnen",en:"Open e-mail",pl:"Otwórz e-mail"},
+i1:{de:"E-Mail",en:"E-mail",pl:"E-mail"},
+i2:{de:"Telefon und WhatsApp",en:"Phone and WhatsApp",pl:"Telefon i WhatsApp"},
+i3:{de:"Wo",en:"Where",pl:"Gdzie"},
+i3t:{de:"Burg Hauenstein, Krásný Les bei Ostrov, Erzgebirge",en:"Hauenstein Castle, Krásný Les near Ostrov, Ore Mountains",pl:"Zamek Hauenštejn, Krásný Les koło Ostrova, Rudawy"},
+i4:{de:"Website der Burg",en:"Castle website",pl:"Strona zamku"},
+i5:{de:"Auf der Burg gibt es keinen Empfang. Wenn ich dort bin, antworte ich per WhatsApp, sobald ich Internet habe.",en:"There's no signal at the castle. When I'm there, I'll reply on WhatsApp as soon as I get internet.",pl:"Na zamku nie ma zasięgu. Gdy tam jestem, odpowiem przez WhatsApp, gdy tylko złapię internet."},
+ft:{de:"Digital Detox auf Burg Hauenstein",en:"Digital detox at Hauenstein Castle",pl:"Cyfrowy detoks na zamku Hauenštejn"}
+};
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const CS={},CSA={};
+document.querySelectorAll('[data-k]').forEach(e=>CS[e.dataset.k]=e.textContent);
+document.querySelectorAll('[data-ka]').forEach(e=>CSA[e.dataset.ka]=e.alt);
+let lang='cs';
+const pickMap={retreat:'pobyt',noc:'poukaz',svatby:'svatba',pobyt:'pobyt',firmy:'firma',deti:'jine',silvestr:'silvestr',poukaz:'poukaz',kostky:'kostky',paranoia:'paranoia',komnaty:'pobyt'};
+
+const PLAN={"cs": [["Velikonoce", "Tradice", "Beránkův hod", "Velikonoční hostina na hradě, jak se patří: sváteční jídlo, jarní pohoda a čas s rodinou a přáteli."], ["9.–11. dubna", "Novinka", "Odpoj se: jarní očista na hradě", "Tři dny ticha uprostřed lesů Krušných hor, pro ženy i pro muže. Na hradě není signál ani internet, takže se odpojíte sami. Ráno meditujeme a otužujeme se v ledovém bazénku, vyzkoušíme terapii křikem, společně uvaříme na ohni, vyrobíme si něco na workshopu, sedneme si do večerního kruhu, spálíme lístečky s tím, čeho se chceme zbavit, zazpíváme si a z věže budeme dalekohledem pozorovat hvězdy bez světelného šumu. Od pátku do neděle, ubytování v hradních komnatách a jídlo v ceně. Vyčistíte si hlavu a konečně vypnete."], ["", "Vrací se!", "Zrádci hradu Hauenštejn", "Oblíbená hra plná intrik se vrací. Kdo z vás je zrádce? Nevěřte nikomu, ani vlastnímu stínu."], ["30. dubna", "", "Pálení čarodějnic", "Velká vatra pod hradbami, kostýmy, opékání a čarodějnický rej pro malé i velké."], ["Léto", "", "Dětské dny", "Rytíři, princezny, soutěže a poklady. Den, na který děti jen tak nezapomenou."], ["", "Tradice", "Hauenštejnské slavnosti", "Naše tradiční specialita: hrad ožije historií, hudbou, dobrým jídlem a nechybí ani hornohradské strašení."], ["", "Novinka", "Paranoia: Republika Hauenštejn", "Pokračování naší hry Paranoia. Tentokrát se hráči probudí v době komunismu: fronty, udavači, tajné spolky a soudruzi, kterým nelze věřit. Přežijete v Republice Hauenštejn?"], ["Říjen", "", "Halloween na hradě Hauenštejn", "Hrad za soumraku, dýně, kostýmy a pořádná dávka strachu."], ["Prosinec", "", "Vánoční trhy", "Vánoční atmosféra na hradním nádvoří: řemeslníci, svařák, koledy a vůně perníku."]], "de": [["Ostern", "Tradition", "Osterlamm-Festmahl", "Ein Osterfestmahl auf der Burg, wie es sich gehört: festliches Essen, Frühlingsstimmung und Zeit mit Familie und Freunden."], ["9.–11. April", "Neu", "Abschalten: Frühjahrskur auf der Burg", "Drei Tage Stille mitten in den Wäldern des Erzgebirges, für Frauen und Männer. Auf der Burg gibt es weder Handyempfang noch Internet – das Abschalten passiert von selbst. Morgens meditieren wir und baden im eiskalten Becken, probieren eine Schrei-Therapie, kochen gemeinsam am Feuer, gestalten etwas im Workshop, sitzen abends im Kreis, verbrennen Zettel mit allem, was wir loslassen wollen, singen und beobachten vom Turm aus die Sterne durchs Teleskop, ohne Lichtverschmutzung. Freitag bis Sonntag, Übernachtung in den Burgzimmern und Verpflegung inklusive. Den Kopf frei bekommen und endlich abschalten."], ["", "Kommt zurück!", "Die Verräter von Burg Hauenstein", "Das beliebte Intrigenspiel kehrt zurück. Wer von euch ist der Verräter? Traut niemandem, nicht einmal eurem eigenen Schatten."], ["30. April", "", "Hexenverbrennung (Walpurgisnacht)", "Großes Feuer unter den Burgmauern, Kostüme, Grillen und Hexentanz für Groß und Klein."], ["Sommer", "", "Kindertage", "Ritter, Prinzessinnen, Wettbewerbe und Schätze. Ein Tag, den Kinder nicht so schnell vergessen."], ["", "Tradition", "Hauensteiner Burgfest", "Unsere traditionelle Spezialität: Die Burg erwacht mit Geschichte, Musik und gutem Essen zum Leben – und natürlich mit Spuk auf der Oberen Burg."], ["", "Neu", "Paranoia: Republik Hauenstein", "Die Fortsetzung unseres Spiels Paranoia. Diesmal erwachen die Spieler in der Zeit des Kommunismus: Warteschlangen, Spitzel, Geheimbünde und Genossen, denen man nicht trauen kann. Überleben Sie in der Republik Hauenstein?"], ["Oktober", "", "Halloween auf Burg Hauenstein", "Die Burg in der Dämmerung, Kürbisse, Kostüme und eine ordentliche Portion Gänsehaut."], ["Dezember", "", "Weihnachtsmarkt", "Weihnachtsstimmung im Burghof: Handwerker, Glühwein, Weihnachtslieder und Lebkuchenduft."]], "en": [["Easter", "Tradition", "Easter Lamb Feast", "A proper Easter feast at the castle: festive food, spring vibes and time with family and friends."], ["9–11 April", "New", "Unplug: a spring cleanse at the castle", "Three days of silence deep in the forests of the Ore Mountains, for women and men. The castle has no phone signal or internet, so unplugging happens on its own. In the mornings we meditate and take an ice-cold plunge, try scream therapy, cook together over the fire, make something in a workshop, sit in an evening circle, burn notes with everything we want to let go of, sing, and watch the stars through a telescope from the tower, free of light pollution. Friday to Sunday, accommodation in the castle rooms and meals included. Clear your head and finally switch off."], ["", "It's back!", "Traitors of Hauenstein Castle", "Our favourite game of intrigue returns. Which of you is the traitor? Trust no one, not even your own shadow."], ["30 April", "", "Witch-burning night", "A big bonfire beneath the walls, costumes, roasting sausages and a witches' dance for young and old."], ["Summer", "", "Children's days", "Knights, princesses, games and hidden treasure. A day kids won't forget."], ["", "Tradition", "Hauenstein Castle Festival", "Our traditional speciality: the castle comes alive with history, music and good food – plus our famous Upper Castle haunting."], ["", "New", "Paranoia: Republic of Hauenstein", "The sequel to our Paranoia game. This time players wake up in the communist era: queues, informers, secret societies and comrades you can't trust. Will you survive in the Republic of Hauenstein?"], ["October", "", "Halloween at Hauenstein Castle", "The castle at dusk, pumpkins, costumes and a good dose of goosebumps."], ["December", "", "Christmas market", "Christmas atmosphere in the castle courtyard: craftspeople, mulled wine, carols and the scent of gingerbread."]], "pl": [["Wielkanoc", "Tradycja", "Wielkanocna uczta z barankiem", "Wielkanocna uczta na zamku, jak należy: świąteczne jedzenie, wiosenny nastrój i czas z rodziną i przyjaciółmi."], ["9–11 kwietnia", "Nowość", "Odłącz się: wiosenne oczyszczenie na zamku", "Trzy dni ciszy w sercu lasów Rudaw, dla kobiet i mężczyzn. Na zamku nie ma zasięgu ani internetu, więc odłączysz się sam. Rano medytujemy i morsujemy w lodowatym basenie, próbujemy terapii krzykiem, razem gotujemy na ogniu, tworzymy coś na warsztatach, siadamy w wieczornym kręgu, palimy karteczki z tym, czego chcemy się pozbyć, śpiewamy i z wieży oglądamy gwiazdy przez teleskop, bez zanieczyszczenia światłem. Od piątku do niedzieli, nocleg w zamkowych komnatach i wyżywienie w cenie. Oczyść głowę i wreszcie odpocznij."], ["", "Wraca!", "Zdrajcy zamku Hauenštejn", "Ulubiona gra pełna intryg powraca. Kto z was jest zdrajcą? Nie ufajcie nikomu, nawet własnemu cieniowi."], ["30 kwietnia", "", "Palenie czarownic", "Wielkie ognisko pod murami, kostiumy, pieczenie kiełbasek i taniec czarownic dla małych i dużych."], ["Lato", "", "Dni dziecka", "Rycerze, księżniczki, konkursy i skarby. Dzień, którego dzieci nie zapomną."], ["", "Tradycja", "Święto zamku Hauenštejn", "Nasza tradycyjna specjalność: zamek ożywa historią, muzyką i dobrym jedzeniem – a do tego nasze słynne straszenie na Górnym Zamku."], ["", "Nowość", "Paranoia: Republika Hauenštejn", "Kontynuacja naszej gry Paranoia. Tym razem gracze budzą się w czasach komunizmu: kolejki, donosiciele, tajne stowarzyszenia i towarzysze, którym nie można ufać. Czy przetrwasz w Republice Hauenštejn?"], ["Październik", "", "Halloween na zamku Hauenštejn", "Zamek o zmierzchu, dynie, kostiumy i porządna dawka dreszczyku."], ["Grudzień", "", "Jarmark bożonarodzeniowy", "Świąteczna atmosfera na dziedzińcu zamku: rzemieślnicy, grzane wino, kolędy i zapach pierników."]]};
+const SVC={"cs": [["Svatby na míru", ["Svatební asistence a koordinace celého dne", "Svatební výzdoba na míru", "Slavobrány na míru", "Svatební fotokoutky", "Svatební hry"]], ["Zvuk a moderace", ["Ozvučení technikou JBL", "Mikrofony", "Moderace a program"]], ["Půjčovna", ["Vybavení na sladký bar", "Čokoládová fontána", "Chill pointy na odpočinek", "Deskové hry"]], ["Hry a eventy u vás", ["Naše hry Paranoia, Zrádci hradu Hauenštejn nebo Kostky & meče přivezeme k vám", "Celý event na klíč: na zahradě, v sále, v restauraci i ve firmě"]]], "de": [["Hochzeiten nach Maß", ["Hochzeitsassistenz und Koordination des ganzen Tages", "Hochzeitsdeko nach Maß", "Hochzeitsbögen nach Maß", "Fotoecken für Hochzeiten", "Hochzeitsspiele"]], ["Ton und Moderation", ["Beschallung mit JBL-Technik", "Mikrofone", "Moderation und Programm"]], ["Verleih", ["Ausstattung für die Candy Bar", "Schokoladenbrunnen", "Chill-out-Ecken", "Brettspiele"]], ["Spiele und Events bei Ihnen", ["Unsere Spiele Paranoia, Die Verräter von Burg Hauenstein oder Würfel & Schwerter bringen wir zu Ihnen", "Das ganze Event schlüsselfertig: im Garten, im Saal, im Restaurant oder in der Firma"]]], "en": [["Weddings made to measure", ["Wedding assistance and coordination of the whole day", "Custom wedding decorations", "Custom wedding arches", "Wedding photo booths", "Wedding games"]], ["Sound and hosting", ["Sound system with JBL equipment", "Microphones", "Hosting and programme"]], ["Rentals", ["Sweet bar equipment", "Chocolate fountain", "Chill-out zones", "Board games"]], ["Games and events at your place", ["We bring our games Paranoia, Traitors of Hauenstein Castle or Dice & Swords to you", "A complete turnkey event: in a garden, hall, restaurant or at your company"]]], "pl": [["Wesela na miarę", ["Asystentka ślubna i koordynacja całego dnia", "Dekoracje ślubne na miarę", "Bramy weselne na miarę", "Fotobudki ślubne", "Gry weselne"]], ["Nagłośnienie i prowadzenie", ["Nagłośnienie sprzętem JBL", "Mikrofony", "Prowadzenie i program"]], ["Wypożyczalnia", ["Wyposażenie słodkiego stołu", "Fontanna czekoladowa", "Strefy chill-out", "Gry planszowe"]], ["Gry i eventy u was", ["Nasze gry Paranoia, Zdrajcy zamku Hauenštejn czy Kości i miecze przywieziemy do was", "Cały event pod klucz: w ogrodzie, sali, restauracji lub w firmie"]]]};
+const render=()=>{
+  const d=L[lang];
+  $('svcList').innerHTML=SVC[lang].map(([h,it])=>`<div><h3>${esc(h)}</h3><ul>${it.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+  $('planList').innerHTML=PLAN[lang].map(([w,b,h,p])=>`<details><summary><span class="when">${esc(w||'')}</span><b>${esc(h)}</b>${b?`<span class="b">${esc(b)}</span>`:''}</summary><p>${esc(p)}</p></details>`).join('');
+  $('whatList').innerHTML=d.what.map(([k,h,p])=>`<article class="card"><img src="img/${IMG[k]}" alt="" loading="lazy"><div><h3>${esc(h)}</h3><p>${esc(p)}</p><button class="more" type="button" data-open="${k}">${esc(d.more)} →</button></div></article>`).join('');
+  $('offerList').innerHTML=d.offers.map(([k,t,h,p,pr])=>`<article class="offer"><img src="img/${OIMG[k]}" alt="" loading="lazy"${OIMG[k].startsWith('pl-')?' class="poster"':''}><div class="in"><span class="t">${esc(t)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p><ul class="hl">${d.D[k].inc.slice(0,k==='silvestr'?6:5).map(i=>`<li>${esc(i)}</li>`).join('')}</ul><div class="pr">${esc(pr)}</div><div class="bb"><button class="btn" type="button" data-open="${k}">${esc(d.more)}</button><a class="btn o" href="#kontakt" data-pick="${pickMap[k]}">${esc(d.ask)}</a></div></div></article>`).join('');
+  $('pastList').innerHTML=d.past.map(([h,p],i)=>`<figure><img src="img/${PAST[i]}" alt="${esc(h)}" loading="lazy"><figcaption><b>${esc(h)}</b><span>${esc(p)}</span></figcaption></figure>`).join('');
+  $('roomGal').innerHTML=ROOMS.map(f=>`<button type="button" data-open="komnaty"><img src="img/${f}" alt="" loading="lazy"></button>`).join('');
+  const sel=$('typ'),cur=sel.value;
+  sel.innerHTML=d.types.map(([v,t])=>`<option value="${v}">${esc(t)}</option>`).join('');
+  if(cur)sel.value=cur;
+};
+
+const openD=k=>{
+  const d=L[lang],x=d.D[k];if(!x)return;
+  $('dImg').src='img/'+({noc:'vez-noc.jpg',svatby:'sv-tabule.jpg',paranoia:'hostina.jpg',komnaty:'pokoj1.jpg',silvestr:'nadvori-noc.jpg'}[k]||IMG[k]);
+  const g=(GAL[k]||[]).map(f=>`<img src="img/${f}" alt="" loading="lazy">`).join('');
+  $('dBody').innerHTML=`<span class="t">${esc(x.t)}</span><h3 id="dTitle">${esc(x.h)}</h3><p class="intro">${esc(x.i)}</p>
+   <div class="dcols"><div><h4>${esc(d.incl)}</h4><ul>${x.inc.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>
+   <div><h4>${esc(d.price)}</h4><div class="prices">${x.p.map(([a,b])=>`<div><span>${esc(a)}</span><b>${esc(b)}</b></div>`).join('')}</div><p class="dnote">${esc(x.n)}</p>
+   <div class="bb"><a class="btn" href="#kontakt" data-pick="${pickMap[k]||'jine'}" data-close>${esc(d.book)}</a></div></div></div>
+   ${g?`<h4 style="margin-top:26px">${esc(d.photos)}</h4><div class="dg">${g}</div>`:''}`;
+  $('dClose').setAttribute('aria-label',d.close);
+  const dl=$('dlg');if(!dl.open){try{dl.showModal()}catch(_){dl.setAttribute('open','')}}
+  dl.scrollTop=0;
+  if(location.hash!=='#o-'+k)history.replaceState(null,'','#o-'+k);
+};
+const closeD=()=>{const dl=$('dlg');if(dl.open)dl.close();if(location.hash.startsWith('#o-'))history.replaceState(null,'',location.pathname+location.search)};
+
+const setLang=l=>{
+  lang=L[l]?l:'cs';
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-k]').forEach(e=>{const k=e.dataset.k;e.textContent=lang==='cs'?CS[k]:(T[k]?.[lang]??CS[k])});
+  document.querySelectorAll('[data-ka]').forEach(e=>{const k=e.dataset.ka;e.alt=lang==='cs'?CSA[k]:(T[k]?.[lang]??CSA[k])});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+  render();
+  const m=location.hash.match(/^#o-(\w+)$/);if(m&&$('dlg').open)openD(m[1]);
+  try{localStorage.setItem('lang',lang)}catch(_){}
+};
+
+const vr=$('vrow'),vs=d=>vr.scrollBy({left:d*vr.querySelector('figure').offsetWidth+18*d,behavior:'smooth'});
+$('vprev').addEventListener('click',()=>vs(-1));$('vnext').addEventListener('click',()=>vs(1));
+vr.addEventListener('play',e=>vr.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()}),true);
+const showTab=t=>{document.querySelectorAll('.tp').forEach(p=>p.hidden=p.id!==t);document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.tab===t))};
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+if(location.hash==='#mimo')showTab('mimo');
+$('burger').addEventListener('click',()=>{const m=document.querySelector('.menu');const o=m.classList.toggle('open');$('burger').setAttribute('aria-expanded',o)});
+document.querySelectorAll('.menu a').forEach(x=>x.addEventListener('click',()=>document.querySelector('.menu').classList.remove('open')));
+document.addEventListener('click',e=>{
+  const lb=e.target.closest('.lang button');if(lb){setLang(lb.dataset.l);return}
+  const o=e.target.closest('[data-open]');if(o){openD(o.dataset.open);return}
+  const p=e.target.closest('[data-pick]');if(p){const s=$('typ');s.value=p.dataset.pick;if(p.hasAttribute('data-close'))closeD();}
+});
+$('dClose').addEventListener('click',closeD);
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))closeD()});
+$('dlg').addEventListener('cancel',e=>{e.preventDefault();closeD()});
+
+let start='';
+try{start=localStorage.getItem('lang')||''}catch(_){}
+if(!start){const n=(navigator.language||'cs').slice(0,2);start=['de','en','pl'].includes(n)?n:'cs'}
+setLang(start);
+const fromHash=()=>{const m=location.hash.match(/^#o-(\w+)$/);if(m)openD(m[1])};
+fromHash();addEventListener('hashchange',fromHash);
+
+const f=$('f');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const d=new FormData(f),m=L[lang].msg,sel=$('typ');
+  const txt=`${m[0]}\n\n${m[1]}: ${d.get('jmeno')}\n${m[2]}: ${d.get('kontaktni')}\n${m[3]}: ${sel.options[sel.selectedIndex].text}\n${m[4]}: ${d.get('termin')||'-'}\n\n${d.get('zprava')||''}`;
+  $('out').textContent=txt;
+  $('mail').href='mailto:hrad.hauenstejn@gmail.com?subject='+encodeURIComponent(m[0])+'&body='+encodeURIComponent(txt);
+  const dn=$('done');dn.style.display='block';dn.scrollIntoView({behavior:'smooth',block:'center'});
+});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('out').textContent);$('copy').textContent=L[lang].msg[5]}catch(_){}});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
